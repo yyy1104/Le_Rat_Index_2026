@@ -1,0 +1,58 @@
+[
+  {
+    "topic_id": "densite_alimentaire",
+    "label_en": "Food Density",
+    "label_fr": "Densité alimentaire",
+    "graph_label_fr": "densité alimentaire",
+    "affects_dimension": "food_density",
+    "why_it_matters": "Les politiques de régulation des commerces alimentaires affectent directement les ressources disponibles pour les rats."
+  },
+  {
+    "topic_id": "pression_observee",
+    "label_en": "Observed Pressure",
+    "label_fr": "Pression observée",
+    "graph_label_fr": "pression observée",
+    "affects_dimension": "observed_pressure",
+    "why_it_matters": "Les mesures de gestion des déchets et de propreté réduisent les signalements de nuisibles."
+  },
+  {
+    "topic_id": "habitat_abri",
+    "label_en": "Shelter Habitat",
+    "label_fr": "Habitat-abri",
+    "graph_label_fr": "habitat-abri",
+    "affects_dimension": "shelter_habitat",
+    "why_it_matters": "Les espaces verts et friches offrent des abris aux rats ; leur gestion influence la population."
+  },
+  {
+    "topic_id": "connectivite_egouts",
+    "label_en": "Sewer Connectivity",
+    "label_fr": "Connectivité des égouts",
+    "graph_label_fr": "connectivité des égouts",
+    "affects_dimension": "sewer_connectivity",
+    "why_it_matters": "Le réseau d'égouts est le principal habitat souterrain des rats parisiens."
+  },
+  {
+    "topic_id": "connectivite_metro",
+    "label_en": "Metro Connectivity",
+    "label_fr": "Connectivité du métro",
+    "graph_label_fr": "connectivité du métro",
+    "affects_dimension": "metro_connectivity",
+    "why_it_matters": "Les tunnels et stations de métro servent de corridors de déplacement pour les rats."
+  },
+  {
+    "topic_id": "perturbation_chantiers",
+    "label_en": "Construction Disruption",
+    "label_fr": "Perturbation des chantiers",
+    "graph_label_fr": "perturbation des chantiers",
+    "affects_dimension": "construction_disruption",
+    "why_it_matters": "Les chantiers perturbent les terriers et déplacent les populations de rats en surface."
+  },
+  {
+    "topic_id": "implementation_capacity",
+    "label_en": "Implementation Capacity",
+    "label_fr": "Capacité de mise en œuvre",
+    "graph_label_fr": "capacité de mise en œuvre",
+    "affects_dimension": null,
+    "why_it_matters": "La capacité d'un candidat à exécuter ses promesses détermine l'impact réel de ses politiques."
+  }
+]

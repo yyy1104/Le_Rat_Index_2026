@@ -1,0 +1,422 @@
+[
+  {
+    "score_id": "score_001",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Créer un service municipal de collecte des déchets alimentaires et cartons pour ",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_002",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "pression_observee",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 3 mesure(s): Réduire les déchets de 100 000 tonnes d'ici 2030; Développer le compostage et le tri des biodéchets dans tous les quartiers; Déployer une politique de réemploi et d’emballages consignés",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_003",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "habitat_abri",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Créer des brigades anti-incivilités dans chaque arrondissement; Mettre en place une collecte à domicile des gros encombrants; Augmenter les amendes pour dépôts sauvages",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_004",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_005",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Créer 15 nouvelles lignes de bus express; Lancer un métro 24h/24 sur les lignes automatisées 1, 4 et 14; Maintenir la gratuité Navigo pour les enfants, les jeunes, certains seniors et l",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_006",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Déployer des référents « propreté et travaux » par quartier",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_007",
+    "candidate_id": "emmanuel_gregoire",
+    "topic_id": "implementation_capacity",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Ajouter 1 000 policiers municipaux; Installer des kiosques mobiles de police municipale dans chaque arrondissement e; Déployer 500 caméras tactiques mobiles de vidéoprotection",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_008",
+    "candidate_id": "rachida_dati",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_009",
+    "candidate_id": "rachida_dati",
+    "topic_id": "pression_observee",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.42 basé sur 5 mesure(s): Confier la collecte des déchets à des opérateurs privés; Rendre Paris propre 24h/24, 7j/7; Lancer un grand plan contre la prolifération des rats",
+    "evidence_count": 5,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_010",
+    "candidate_id": "rachida_dati",
+    "topic_id": "habitat_abri",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Réorganiser la direction de la propreté et déléguer une partie des effectifs aux; Verbaliser fermement les incivilités avec la police municipale; Moderniser les équipements de propreté et expérimenter l’IA pour prioriser les z",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_011",
+    "candidate_id": "rachida_dati",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_012",
+    "candidate_id": "rachida_dati",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Présenter un plan global de mobilité à l'échelle de Paris; Rendre le métro accessible aux personnes handicapées en commençant par la ligne ; Développer des parkings-relais connectés aux lignes de métro en périphérie",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_013",
+    "candidate_id": "rachida_dati",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_014",
+    "candidate_id": "rachida_dati",
+    "topic_id": "implementation_capacity",
+    "score_label": "moderate_helpful",
+    "topic_multiplier": 0.97,
+    "scoring_rationale": "Score 0.5 basé sur 2 mesure(s): Porter la police municipale à 5 000 agents armés; Porter la vidéoprotection à 8 000 caméras",
+    "evidence_count": 2,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_015",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_016",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "pression_observee",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 3 mesure(s): Privatiser la collecte des déchets et le nettoiement des rues; Mobiliser l’IA pour optimiser la collecte et le nettoiement; Remplacer l’ensemble des camions de collecte par des véhicules électriques",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_017",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "habitat_abri",
+    "score_label": "moderate_helpful",
+    "topic_multiplier": 0.97,
+    "scoring_rationale": "Score 0.5 basé sur 2 mesure(s): Rendre Paris propre partout et tout le temps; Associer les communes de première couronne à l’amélioration de la propreté",
+    "evidence_count": 2,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_018",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_019",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Installer des feux intelligents donnant automatiquement la priorité aux bus; Créer trois grands corridors de bus express dans Paris; Étendre le service nocturne des lignes 1, 4 et 14 puis d'autres lignes après aut",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_020",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_021",
+    "candidate_id": "pierre_yves_bournazel",
+    "topic_id": "implementation_capacity",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Créer une police municipale de proximité de 6 000 agents; Moderniser la vidéoprotection pour détecter les infractions et dépôts sauvages; Créer une brigade canine municipale et des brigades communes avec la police nati",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_022",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_023",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "pression_observee",
+    "score_label": "moderate_helpful",
+    "topic_multiplier": 0.97,
+    "scoring_rationale": "Score 0.58 basé sur 7 mesure(s): Remunicipaliser 100 % du service public de la propreté à horizon 2030; Recruter 300 agents supplémentaires à horizon 2032; Investir 30 à 40 millions d’euros supplémentaires sur la mandature pour la propr",
+    "evidence_count": 7,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_024",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "habitat_abri",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Créer un référent de quartier parmi les agents municipaux pour les questions de ; Créer au moins une régie de quartier par arrondissement; Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_025",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Installer des grillages anti-remontée sur 10 000 plaques d’égouts d’ici 2032",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_026",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Geler les tarifs des tickets et abonnements de transport en Île-de-France; S'opposer à la privatisation des transports et au démantèlement de la RATP; Renforcer le réseau des Traverses parisiennes et de proche banlieue",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_027",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Interdire les chantiers et travaux bruyants à partir de 20h en semaine et du sam; Créer une brigade municipale du bruit équipée de sonomètres; Rendre systématiques les déviations protégées pour cyclistes et piétons lors des",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_028",
+    "candidate_id": "sophia_chikirou",
+    "topic_id": "implementation_capacity",
+    "score_label": "moderate_helpful",
+    "topic_multiplier": 0.97,
+    "scoring_rationale": "Score 0.5 basé sur 2 mesure(s): Créer des antennes de proximité de la police municipale dans les maisons de quar; Recruter 300 agents supplémentaires pour la propreté à horizon 2032",
+    "evidence_count": 2,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_029",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Prioriser les PME-TPE dans les commandes municipales et faciliter les livraisons",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_030",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "pression_observee",
+    "score_label": "weak_or_delayed",
+    "topic_multiplier": 1.03,
+    "scoring_rationale": "Score 0.17 basé sur 2 mesure(s): Externaliser la collecte des déchets; Assurer la propreté 24h/24 en redéployant les effectifs sur le terrain",
+    "evidence_count": 2,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_031",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "habitat_abri",
+    "score_label": "moderate_helpful",
+    "topic_multiplier": 0.97,
+    "scoring_rationale": "Score 0.5 basé sur 2 mesure(s): Assurer la propreté 24h/24; Réviser le plan de circulation pour faciliter les livraisons des commerces",
+    "evidence_count": 2,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_032",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_033",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Revoir et fluidifier les circuits de livraison pour les commerces; Rétablir une tarification de stationnement identique dans tout Paris; Adapter les plans de circulation pour mieux protéger piétons, cyclistes et autom",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_034",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Créer une charte renforcée de respect de l’urbanisme parisien et des bâtiments h",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_035",
+    "candidate_id": "thierry_mariani",
+    "topic_id": "implementation_capacity",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 0.75 basé sur 3 mesure(s): Renforcer les effectifs de la police municipale et multiplier les patrouilles po; Créer 7 brigades spécialisées, dont une brigade d’action rapide et une police d’; Armer la police municipale et augmenter la vidéoprotection",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_036",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "densite_alimentaire",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_037",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "pression_observee",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 3 mesure(s): Confier entièrement le ramassage des ordures ménagères au privé; Confier le nettoyage de la voirie au privé; Mettre en œuvre un plan anti-rats",
+    "evidence_count": 3,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_038",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "habitat_abri",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.25 basé sur 1 mesure(s): Rendre la ville propre par privatisation du ramassage des ordures et du nettoyag",
+    "evidence_count": 1,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_039",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "connectivite_egouts",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_040",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "connectivite_metro",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Utiliser l'intelligence artificielle pour piloter les feux et fluidifier la circ; Ajouter 15 000 places de stationnement et étendre le stationnement résidentiel; Refondre la rue de Rivoli",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_041",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "perturbation_chantiers",
+    "score_label": "neutral_or_unclear",
+    "topic_multiplier": 1.0,
+    "scoring_rationale": "Score 0.0 — no_high_confidence_evidence_found",
+    "evidence_count": 0,
+    "collected_at": "2026-03-14T16:39:11Z"
+  },
+  {
+    "score_id": "score_042",
+    "candidate_id": "sarah_knafo",
+    "topic_id": "implementation_capacity",
+    "score_label": "strong_helpful",
+    "topic_multiplier": 0.92,
+    "scoring_rationale": "Score 1.0 basé sur 4 mesure(s): Porter les effectifs de police municipale à 8 000 agents; Armer la police municipale; Créer une brigade municipale montée à cheval et une brigade canine",
+    "evidence_count": 4,
+    "collected_at": "2026-03-14T16:39:11Z"
+  }
+]

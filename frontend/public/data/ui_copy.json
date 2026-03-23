@@ -1,0 +1,23 @@
+{
+  "app_title": "Le Rat Index 2026",
+  "app_subtitle": "Simulateur Paris",
+  "page_candidate_title": "Choisissez votre candidat",
+  "page_candidate_subtitle": "Combien de rats allez-vous croiser selon votre candidat ?",
+  "page_arrondissement_title": "Choisissez votre arrondissement",
+  "page_lifestyle_title": "Quel est votre mode de vie ?",
+  "page_loading_text": "Calcul en cours...",
+  "page_result_unit": "rencontres de rats par an",
+  "btn_confirm": "Confirmer",
+  "btn_graph": "Voir le calcul",
+  "btn_share": "Partager",
+  "btn_back": "Retour",
+  "btn_simulate": "Faire ma simulation",
+  "shared_result_label": "Résultat partagé",
+  "risk_levels": {
+    "faible": "Risque faible",
+    "modere": "Risque modéré",
+    "eleve": "Risque élevé",
+    "tres_eleve": "Risque très élevé"
+  },
+  "footer_disclaimer": "Le Rat Index 2026 est un projet satirique. Les données sont approximatives et pédagogiques. Ce projet est une expérimentation non commerciale à but informatif."
+}

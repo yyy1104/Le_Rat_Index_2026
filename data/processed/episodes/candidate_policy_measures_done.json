@@ -1,0 +1,2102 @@
+{
+  "metadata": {
+    "created_date": "2026-03-12",
+    "audited_date": "2026-03-14",
+    "source": "Paris Mayor 2026 Research - audited and normalized dataset",
+    "version": "3.1",
+    "note": "Audited policy measures for 6 Paris 2026 mayoral candidates. Added a broad 'connectivite_metro' topic covering mobility, traffic and public-transport measures that can affect metro accessibility, ridership or intermodality.",
+    "candidate_count": 6,
+    "score_definition": "Per-topic score is audited evidence density (0.25 per retained high-confidence measure, capped at 1.0). It is not an ideological intensity score.",
+    "poll_note": "poll_score_pct reflects the latest compiled first-round polling table visible on 2026-03-14; poll_score_pct_seed preserves the original seed value.",
+    "quality_rule": "Do not infer a policy from ideology alone. For connectivite_metro, only explicit mobility / traffic / public-transport measures with a plausible effect on metro accessibility, ridership, service, or intermodality were retained."
+  },
+  "candidates": {
+    "emmanuel_gregoire": {
+      "name": "Emmanuel Grégoire",
+      "party": "Parti socialiste / Gauche unie",
+      "party_short": "PS",
+      "sources": [
+        "https://emmanuel-gregoire-2026.fr/programme/",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://www.reuters.com/sustainability/climate-energy/paris-mayoral-race-tests-support-green-transformation-2026-03-13/",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Programme officiel Emmanuel Grégoire",
+          "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "TF1 Info / AFP - comparaison des candidats",
+          "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+          "source_type": "major_media",
+          "publish_date": "2026-03-12",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Reuters - dynamique électorale",
+          "source_url": "https://www.reuters.com/sustainability/climate-energy/paris-mayoral-race-tests-support-green-transformation-2026-03-13/",
+          "source_type": "major_media",
+          "publish_date": "2026-03-13",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Ajouter 1 000 policiers municipaux",
+              "description": "Renforcement massif des effectifs, avec présence 24h/24 et 7j/7.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Installer des kiosques mobiles de police municipale dans chaque arrondissement et sur les points chauds",
+              "description": "Dispositif de proximité pour signaler rapidement une nuisance ou une insécurité.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Déployer 500 caméras tactiques mobiles de vidéoprotection",
+              "description": "Recours présenté comme ciblé et évalué, en appui aux patrouilles.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Réduire les déchets de 100 000 tonnes d'ici 2030",
+              "description": "Objectif quantifié de réduction des déchets à l'échelle de la ville.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Développer le compostage et le tri des biodéchets dans tous les quartiers",
+              "description": "Tri généralisé au pied des immeubles et dans l’espace public.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Déployer une politique de réemploi et d’emballages consignés",
+              "description": "Ressourceries et emballages réemployables, notamment dans la vente à emporter.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer des brigades anti-incivilités dans chaque arrondissement",
+              "description": "Présence quotidienne pour sanctionner dépôts sauvages, mégots et déjections canines.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Mettre en place une collecte à domicile des gros encombrants",
+              "description": "Collecte sur rendez-vous pour limiter les dépôts sur trottoir et favoriser le réemploi.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Augmenter les amendes pour dépôts sauvages",
+              "description": "Minimum annoncé de 500€ pour les particuliers et 1000€ pour les professionnels.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Nommer des référents « propreté et travaux » dans chaque quartier",
+              "description": "Agents dédiés pour traiter rapidement les irritants du quotidien liés à la propreté et aux travaux.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer un service municipal de collecte des déchets alimentaires et cartons pour les petits commerces",
+              "description": "Service présenté comme plus compétitif que les prestataires privés, pour réduire les dépôts sauvages.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "densite_alimentaire",
+              "topic_label_fr": "Densité alimentaire"
+            }
+          ],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Déployer des référents « propreté et travaux » par quartier",
+              "description": "Mesure explicitement destinée à accélérer le traitement des perturbations liées aux travaux.",
+              "source_label": "Programme officiel Emmanuel Grégoire",
+              "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "perturbation_chantiers",
+              "topic_label_fr": "Perturbation des chantiers"
+            }
+          ],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer 15 nouvelles lignes de bus express",
+              "description": "Lignes conçues sur des itinéraires dédiés, sécurisés et accessibles, avec forte fréquence aux heures de pointe.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Lancer un métro 24h/24 sur les lignes automatisées 1, 4 et 14",
+              "description": "Extension explicite de l'amplitude du métro, présentée comme un levier majeur d'offre de transport public.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Maintenir la gratuité Navigo pour les enfants, les jeunes, certains seniors et les personnes en situation de handicap",
+              "description": "Mesure tarifaire favorisant l'usage des transports publics, y compris du métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Rendre les transports publics plus accessibles et plus sûrs",
+              "description": "Programme évoquant un travail avec l'État et la Région sur l'accessibilité, les arrêts à la demande dans les bus et le renforcement de la sécurité dans le métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 28.5,
+      "poll_score_pct": 31.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 12,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    },
+    "rachida_dati": {
+      "name": "Rachida Dati",
+      "party": "Les Républicains / UDI / MoDem",
+      "party_short": "LR",
+      "sources": [
+        "https://rachidadati2026.com/",
+        "https://rd2026.aurestrat.fr/programme-proprete/",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Site officiel Rachida Dati 2026",
+          "source_url": "https://rachidadati2026.com/",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Programme propreté - Rachida Dati",
+          "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "TF1 Info / AFP - comparaison des candidats",
+          "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+          "source_type": "major_media",
+          "publish_date": "2026-03-12",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 0.5,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Porter la police municipale à 5 000 agents armés",
+              "description": "Promesse explicitement affichée sur le site officiel.",
+              "source_label": "Site officiel Rachida Dati 2026",
+              "source_url": "https://rachidadati2026.com/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Porter la vidéoprotection à 8 000 caméras",
+              "description": "Objectif affiché sur le site officiel.",
+              "source_label": "Site officiel Rachida Dati 2026",
+              "source_url": "https://rachidadati2026.com/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.42,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Confier la collecte des déchets à des opérateurs privés",
+              "description": "Privatisation présentée comme levier d’efficacité homogène dans tous les arrondissements.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Rendre Paris propre 24h/24, 7j/7",
+              "description": "Engagement central de campagne sur la propreté en continu.",
+              "source_label": "Site officiel Rachida Dati 2026",
+              "source_url": "https://rachidadati2026.com/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Lancer un grand plan contre la prolifération des rats",
+              "description": "Mesure explicitement formulée sur le site de campagne.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Utiliser de la glace carbonique et des pièges connectés contre les rats",
+              "description": "Outils explicitement cités comme dispositifs efficaces et écologiques.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Créer des brigades de la propreté à intervention rapide",
+              "description": "Équipes pouvant intervenir plusieurs fois par jour dans les zones les plus fréquentées ou sur signalement.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Réorganiser la direction de la propreté et déléguer une partie des effectifs aux maires d’arrondissement",
+              "description": "Décentralisation partielle pour une action de proximité.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Verbaliser fermement les incivilités avec la police municipale",
+              "description": "Sanction des comportements qui dégradent le cadre de vie.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Moderniser les équipements de propreté et expérimenter l’IA pour prioriser les zones à nettoyer",
+              "description": "Orientation explicite vers une gestion plus technologique du nettoyage urbain.",
+              "source_label": "Programme propreté - Rachida Dati",
+              "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Présenter un plan global de mobilité à l'échelle de Paris",
+              "description": "Cadre général de réorganisation des déplacements urbains pouvant affecter l'accès et l'usage du métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Rendre le métro accessible aux personnes handicapées en commençant par la ligne 6",
+              "description": "Mesure explicite d'accessibilité du réseau métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Développer des parkings-relais connectés aux lignes de métro en périphérie",
+              "description": "Intermodalité explicite entre voiture et métro, avec tarif présenté comme homogène et abordable.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Restaurer des couloirs de bus et élargir les trottoirs sur des axes structurants comme la rue de Rivoli",
+              "description": "Réallocation de l'espace public en faveur des transports collectifs et de l'accès piéton.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 26.0,
+      "poll_score_pct": 26.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 10,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    },
+    "pierre_yves_bournazel": {
+      "name": "Pierre-Yves Bournazel",
+      "party": "Horizons / Renaissance",
+      "party_short": "Horizons",
+      "sources": [
+        "https://bournazel.paris/",
+        "https://bournazel.paris/engagements/proprete",
+        "https://bournazel.paris/engagements/securite",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Site officiel Pierre-Yves Bournazel",
+          "source_url": "https://bournazel.paris/",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Engagement propreté - Bournazel",
+          "source_url": "https://bournazel.paris/engagements/proprete",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Engagement sécurité - Bournazel",
+          "source_url": "https://bournazel.paris/engagements/securite",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer une police municipale de proximité de 6 000 agents",
+              "description": "Présence 24h/24, 7j/7, armement létal, numéro dédié 7517.",
+              "source_label": "Engagement sécurité - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/securite",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Moderniser la vidéoprotection pour détecter les infractions et dépôts sauvages",
+              "description": "Recours à de nouvelles technologies de vidéoprotection.",
+              "source_label": "Engagement sécurité - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/securite",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Créer une brigade canine municipale et des brigades communes avec la police nationale",
+              "description": "Mesures explicites de renforcement opérationnel.",
+              "source_label": "Engagement sécurité - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/securite",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Privatiser la collecte des déchets et le nettoiement des rues",
+              "description": "Mesure centrale de son « plan propreté ».",
+              "source_label": "Engagement propreté - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/proprete",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Mobiliser l’IA pour optimiser la collecte et le nettoiement",
+              "description": "Géolocalisation des déchets et optimisation des trajets de collecte.",
+              "source_label": "Engagement propreté - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/proprete",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Remplacer l’ensemble des camions de collecte par des véhicules électriques",
+              "description": "Mesure présentée pour réduire bruit et pollution.",
+              "source_label": "Engagement propreté - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/proprete",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 0.5,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Rendre Paris propre partout et tout le temps",
+              "description": "Objectif affiché dans son plan propreté, avec résultats visibles dès les 100 premiers jours.",
+              "source_label": "Engagement propreté - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/proprete",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Associer les communes de première couronne à l’amélioration de la propreté",
+              "description": "Mutualisation des coûts et de l’efficacité sur les enjeux qui dépassent les frontières communales.",
+              "source_label": "Engagement propreté - Bournazel",
+              "source_url": "https://bournazel.paris/engagements/proprete",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Installer des feux intelligents donnant automatiquement la priorité aux bus",
+              "description": "Mesure de fluidification des bus et d'amélioration des correspondances avec le métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Créer trois grands corridors de bus express dans Paris",
+              "description": "Offre structurante de transport collectif pour soulager la congestion et améliorer l'intermodalité.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Étendre le service nocturne des lignes 1, 4 et 14 puis d'autres lignes après automatisation",
+              "description": "Extension explicite de l'offre métro en soirée et la nuit.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Accélérer l'automatisation du métro sur les lignes 7, 8 et 9",
+              "description": "Mesure explicite visant à accroître la performance du réseau métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 18.5,
+      "poll_score_pct": 12.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 8,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    },
+    "sophia_chikirou": {
+      "name": "Sophia Chikirou",
+      "party": "La France insoumise / Nouveau Paris Populaire",
+      "party_short": "LFI",
+      "sources": [
+        "https://sophiapourparis.fr/le-programme/",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+          "source_url": "https://sophiapourparis.fr/le-programme/",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "TF1 Info / AFP - comparaison des candidats",
+          "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+          "source_type": "major_media",
+          "publish_date": "2026-03-12",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 0.5,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer des antennes de proximité de la police municipale dans les maisons de quartier",
+              "description": "Mesure aussi résumée par TF1/AFP dans la comparaison des candidats.",
+              "source_label": "TF1 Info / AFP - comparaison des candidats",
+              "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+              "publish_date": "2026-03-12",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Recruter 300 agents supplémentaires pour la propreté à horizon 2032",
+              "description": "Renforcement explicite des moyens humains municipaux.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.58,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Remunicipaliser 100 % du service public de la propreté à horizon 2030",
+              "description": "Non-renouvellement programmé des DSP après audit.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Recruter 300 agents supplémentaires à horizon 2032",
+              "description": "Renforcement annoncé des équipes publiques de propreté.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Investir 30 à 40 millions d’euros supplémentaires sur la mandature pour la propreté",
+              "description": "Montant explicitement annoncé dans le programme.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Poursuivre un objectif « zéro incinération » et valoriser 100 % des biodéchets en biométhane",
+              "description": "Orientation explicite sur le traitement des déchets.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Mettre en œuvre un plan de régulation éthique des populations de rongeurs",
+              "description": "Orientation explicite vers des méthodes non létales et structurées.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Porter le budget dédié à 15 millions d’euros par an et intervenir sous 24h après signalement",
+              "description": "Objectif de réaction rapide aux alertes rongeurs.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Privilégier des méthodes respectueuses de la sensibilité animale et réduire les sources de nourriture",
+              "description": "Approche explicitement non létale.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Installer des grillages anti-remontée sur 10 000 plaques d’égouts d’ici 2032",
+              "description": "Mesure explicite pour limiter la remontée de rongeurs depuis les égouts.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_egouts",
+              "topic_label_fr": "Connectivité des égouts"
+            }
+          ],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer un référent de quartier parmi les agents municipaux pour les questions de propreté",
+              "description": "Point de contact identifié par les habitants.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Créer au moins une régie de quartier par arrondissement",
+              "description": "Renforcement de la gestion locale et de proximité de la propreté.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+              "description": "Mesure explicite liée à la propreté et à la lutte contre les déchets alimentaires au sol.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+              "description": "Mesure visant à réduire rapidement les déchets alimentaires dans l’espace public.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "densite_alimentaire",
+              "topic_label_fr": "Densité alimentaire"
+            }
+          ],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Interdire les chantiers et travaux bruyants à partir de 20h en semaine et du samedi midi le week-end",
+              "description": "Restriction horaire explicite pour réduire les nuisances.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "perturbation_chantiers",
+              "topic_label_fr": "Perturbation des chantiers"
+            },
+            {
+              "measure": "Créer une brigade municipale du bruit équipée de sonomètres",
+              "description": "Brigade dédiée à la prévention, la médiation et la conciliation.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "perturbation_chantiers",
+              "topic_label_fr": "Perturbation des chantiers"
+            },
+            {
+              "measure": "Rendre systématiques les déviations protégées pour cyclistes et piétons lors des chantiers",
+              "description": "Mesure explicite de sécurisation des chantiers.",
+              "source_label": "Programme officiel Sophia Chikirou / Nouveau Paris Populaire",
+              "source_url": "https://sophiapourparis.fr/le-programme/",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "perturbation_chantiers",
+              "topic_label_fr": "Perturbation des chantiers"
+            }
+          ],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Geler les tarifs des tickets et abonnements de transport en Île-de-France",
+              "description": "Mesure tarifaire destinée à soutenir l'usage du transport public.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "S'opposer à la privatisation des transports et au démantèlement de la RATP",
+              "description": "Orientation explicite sur la gouvernance et la continuité du service public de transport.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Renforcer le réseau des Traverses parisiennes et de proche banlieue",
+              "description": "Mesure destinée à mieux desservir les secteurs éloignés du métro et à améliorer les correspondances.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Augmenter la fréquence des bus et étudier des corridors continus sur grands axes",
+              "description": "Mesures explicites de renforcement de l'offre de transport collectif.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 16.5,
+      "poll_score_pct": 13.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 17,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    },
+    "thierry_mariani": {
+      "name": "Thierry Mariani",
+      "party": "Rassemblement National / UDR",
+      "party_short": "RN",
+      "sources": [
+        "https://www.mariani-2026.fr/Le-programme",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Programme officiel Thierry Mariani",
+          "source_url": "https://www.mariani-2026.fr/Le-programme",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "TF1 Info / AFP - comparaison des candidats",
+          "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+          "source_type": "major_media",
+          "publish_date": "2026-03-12",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Renforcer les effectifs de la police municipale et multiplier les patrouilles pour intervenir 24h/24",
+              "description": "Mesure principale de capacité de mise en œuvre.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Créer 7 brigades spécialisées, dont une brigade d’action rapide et une police d’arrondissement",
+              "description": "Mesure explicitement listée dans le programme.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Armer la police municipale et augmenter la vidéoprotection",
+              "description": "Position corroborée par TF1/AFP dans le comparatif des candidats.",
+              "source_label": "TF1 Info / AFP - comparaison des candidats",
+              "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+              "publish_date": "2026-03-12",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.17,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Externaliser la collecte des déchets",
+              "description": "Mesure explicitement formulée dans la rubrique urbanisme et biodiversité.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Assurer la propreté 24h/24 en redéployant les effectifs sur le terrain",
+              "description": "Formulation explicite du programme.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 0.5,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Assurer la propreté 24h/24",
+              "description": "Mesure explicite du programme.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            },
+            {
+              "measure": "Réviser le plan de circulation pour faciliter les livraisons des commerces",
+              "description": "Mesure connexe sur les conditions opérationnelles du commerce et de la voirie.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Prioriser les PME-TPE dans les commandes municipales et faciliter les livraisons des commerces",
+              "description": "Mesures explicites sur le tissu commercial, sans volet sanitaire spécifique.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "densite_alimentaire",
+              "topic_label_fr": "Densité alimentaire"
+            }
+          ],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Créer une charte renforcée de respect de l’urbanisme parisien et des bâtiments haussmanniens",
+              "description": "Mesure explicite relevant de l’urbanisme et du cadre bâti.",
+              "source_label": "Programme officiel Thierry Mariani",
+              "source_url": "https://www.mariani-2026.fr/Le-programme",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "perturbation_chantiers",
+              "topic_label_fr": "Perturbation des chantiers"
+            }
+          ],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 0.75,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Revoir et fluidifier les circuits de livraison pour les commerces",
+              "description": "Mesure de trafic urbain pouvant modifier la congestion de voirie et donc les conditions d'accès aux transports collectifs.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Rétablir une tarification de stationnement identique dans tout Paris",
+              "description": "Mesure de circulation et de stationnement susceptible d'influencer l'arbitrage entre voiture et transport public.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Adapter les plans de circulation pour mieux protéger piétons, cyclistes et automobilistes",
+              "description": "Réorganisation de la circulation ayant un effet indirect sur l'accessibilité urbaine et les reports modaux.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 7.5,
+      "poll_score_pct": 5.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 9,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    },
+    "sarah_knafo": {
+      "name": "Sarah Knafo",
+      "party": "Reconquête !",
+      "party_short": "REC",
+      "sources": [
+        "https://sarahpourparis.fr/unevilleheureuse",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "sources_catalog": [
+        {
+          "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+          "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+          "publish_date": "2026-03-14"
+        },
+        {
+          "source_label": "Programme officiel Sarah Knafo",
+          "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+          "source_type": "official",
+          "publish_date": null,
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "TF1 Info / AFP - comparaison des candidats",
+          "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+          "source_type": "major_media",
+          "publish_date": "2026-03-12",
+          "last_verified_date": "2026-03-14"
+        },
+        {
+          "source_label": "Sortiraparis - mobilité et circulation des candidats",
+          "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+          "source_type": "major_media",
+          "publish_date": "2026-01-22",
+          "last_verified_date": "2026-03-14"
+        }
+      ],
+      "policies": {
+        "implementation_capacity": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Porter les effectifs de police municipale à 8 000 agents",
+              "description": "Mesure explicitement listée dans la section « Renforcer la police municipale ».",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Armer la police municipale",
+              "description": "Mesure explicitement listée dans la section « Renforcer la police municipale ».",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 2,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Créer une brigade municipale montée à cheval et une brigade canine",
+              "description": "Mesures explicitement listées dans le programme.",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            },
+            {
+              "measure": "Déployer 500 policiers municipaux sur le réseau de transport en commun parisien",
+              "description": "Mesure explicitement mentionnée dans le programme.",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "implementation_capacity",
+              "topic_label_fr": "Capacité de mise en œuvre"
+            }
+          ],
+          "label_fr": "Capacité de mise en œuvre",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Confier entièrement le ramassage des ordures ménagères au privé",
+              "description": "Mesure explicitement listée dans la section « Une ville propre ».",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Confier le nettoyage de la voirie au privé",
+              "description": "Mesure explicitement listée dans la section « Une ville propre ».",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            },
+            {
+              "measure": "Mettre en œuvre un plan anti-rats",
+              "description": "Mesure explicitement listée dans la section « Une ville propre ».",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "pression_observee",
+              "topic_label_fr": "Pression observée"
+            }
+          ],
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Égouts et drainage",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "habitat_abri": {
+          "score": 0.25,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Rendre la ville propre par privatisation du ramassage des ordures et du nettoyage de la voirie",
+              "description": "Le programme articule la propreté autour de ces deux leviers principaux.",
+              "source_label": "Programme officiel Sarah Knafo",
+              "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+              "publish_date": null,
+              "last_verified_date": "2026-03-14",
+              "source_type": "official",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "habitat_abri",
+              "topic_label_fr": "Habitat et abri"
+            }
+          ],
+          "label_fr": "Nettoyage de l'espace public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        },
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Contrôle des commerces alimentaires",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_method": "audited_evidence_density",
+          "measures": [],
+          "label_fr": "Atténuation des chantiers",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "no_high_confidence_evidence_found"
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_method": "audited_evidence_density",
+          "measures": [
+            {
+              "measure": "Utiliser l'intelligence artificielle pour piloter les feux et fluidifier la circulation",
+              "description": "Mesure de gestion du trafic ayant un effet sur les temps de parcours et les arbitrages modaux.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Ajouter 15 000 places de stationnement et étendre le stationnement résidentiel",
+              "description": "Mesure structurante de politique de mobilité favorisant l'usage de la voiture, avec effet indirect sur le recours au métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Refondre la rue de Rivoli",
+              "description": "Réaménagement d'un axe majeur pouvant affecter les bus, le vélo, la marche et l'accès aux stations.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "medium",
+              "relevance": "indirect_transport_effect",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            },
+            {
+              "measure": "Améliorer le service Vélib'",
+              "description": "Mesure de mobilité alternative ayant un effet sur l'intermodalité avec le métro.",
+              "source_label": "Sortiraparis - mobilité et circulation des candidats",
+              "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+              "publish_date": "2026-01-22",
+              "last_verified_date": "2026-03-14",
+              "source_type": "major_media",
+              "evidence_status": "explicit_positive",
+              "confidence": "high",
+              "relevance": "directly_relevant",
+              "evidence_count": 1,
+              "topic_key": "connectivite_metro",
+              "topic_label_fr": "Mobilité / trafic / transport public (effet métro)"
+            }
+          ],
+          "label_fr": "Mobilité / trafic / transport public",
+          "default_multiplier_if_missing": 1.0,
+          "coverage_status": "high_confidence_evidence_found"
+        }
+      },
+      "poll_score_pct_seed": 8.5,
+      "poll_score_pct": 12.0,
+      "poll_score_source": {
+        "source_label": "Compiled latest polling table (Wikipedia page citing OpinionWay 5-10 Mar 2026)",
+        "source_url": "https://en.wikipedia.org/wiki/2026_Paris_municipal_election",
+        "publish_date": "2026-03-14"
+      },
+      "audit_summary": {
+        "retained_or_added_high_confidence_measures": 8,
+        "audit_status": "reviewed_and_normalized",
+        "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+      }
+    }
+  },
+  "topic_search_keywords_fr": {
+    "implementation_capacity": [
+      "Capacité de mise en œuvre",
+      "police municipale",
+      "effectifs de nettoyage",
+      "agents de propreté",
+      "vidéoprotection",
+      "vidéosurveillance",
+      "décentralisation",
+      "maires d'arrondissement",
+      "budget propreté",
+      "DPE (Direction de la Propreté et de l'Eau)"
+    ],
+    "pression_observee": [
+      "Gestion des déchets",
+      "Gestion des parcs et terriers",
+      "Lutte directe contre les rats",
+      "bacs",
+      "bois de Boulogne",
+      "bois de Vincennes",
+      "brigade anti-rats",
+      "buissons",
+      "collecte des déchets",
+      "corbeilles de rue",
+      "dératisation",
+      "encombrants",
+      "entretien paysager",
+      "espaces verts",
+      "extermination",
+      "jardins publics",
+      "nuisibles",
+      "ordures ménagères",
+      "pièges connectés",
+      "poubelles",
+      "privatisation de la collecte",
+      "prolifération des rats",
+      "ramassage des ordures",
+      "rongeurs",
+      "régulation animale",
+      "squares",
+      "surmulots",
+      "terriers",
+      "tri sélectif",
+      "végétalisation"
+    ],
+    "connectivite_egouts": [
+      "Égouts et drainage",
+      "réseau d'assainissement",
+      "canalisations",
+      "plaques d'égout",
+      "grilles d'égout",
+      "curage",
+      "eaux usées",
+      "sous-sol parisien",
+      "remontée des rats"
+    ],
+    "habitat_abri": [
+      "Nettoyage de l'espace public",
+      "propreté des rues",
+      "dépôts sauvages",
+      "incivilités",
+      "balayage",
+      "jets de mégots",
+      "verbalisation",
+      "amendes",
+      "brigade de propreté",
+      "nettoyage 24h/24"
+    ],
+    "densite_alimentaire": [
+      "Contrôle des commerces alimentaires",
+      "inspections sanitaires",
+      "hygiène des restaurants",
+      "terrasses",
+      "commerces de bouche",
+      "marchés alimentaires",
+      "biodéchets",
+      "déchets alimentaires",
+      "respect des normes"
+    ],
+    "perturbation_chantiers": [
+      "Atténuation des chantiers",
+      "travaux publics",
+      "nuisances de chantier",
+      "voirie",
+      "barricades de chantier",
+      "propreté des chantiers",
+      "bruit des travaux",
+      "planification des chantiers",
+      "aménagement urbain"
+    ]
+  }
+}

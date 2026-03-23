@@ -1,0 +1,3747 @@
+{
+  "generated_at": "2026-03-14T16:39:11Z",
+  "candidate_summaries": {
+    "emmanuel_gregoire": {
+      "name": "Emmanuel Grégoire",
+      "party": "Parti socialiste / Gauche unie",
+      "party_short": "PS",
+      "campaign_url": "https://emmanuel-gregoire-2026.fr/programme/",
+      "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "habitat_abri": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        }
+      },
+      "policy_multiplier_overall": 0.8,
+      "source_urls": [
+        "https://emmanuel-gregoire-2026.fr/programme/",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: 1 mesure(s), score=0.25",
+        "pression_observee: 3 mesure(s), score=0.25",
+        "habitat_abri: 4 mesure(s), score=1.0",
+        "connectivite_egouts: aucune mesure trouvée",
+        "connectivite_metro: 4 mesure(s), score=1.0",
+        "perturbation_chantiers: 1 mesure(s), score=0.25",
+        "implementation_capacity: 3 mesure(s), score=0.75"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [
+          {
+            "description_fr": "Créer un service municipal de collecte des déchets alimentaires et cartons pour les petits commerces",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Service présenté comme plus compétitif que les prestataires privés, pour réduire les dépôts sauvages."
+          }
+        ],
+        "pression_observee": [
+          {
+            "description_fr": "Réduire les déchets de 100 000 tonnes d'ici 2030",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Objectif quantifié de réduction des déchets à l'échelle de la ville."
+          },
+          {
+            "description_fr": "Développer le compostage et le tri des biodéchets dans tous les quartiers",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Tri généralisé au pied des immeubles et dans l’espace public."
+          },
+          {
+            "description_fr": "Déployer une politique de réemploi et d’emballages consignés",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Ressourceries et emballages réemployables, notamment dans la vente à emporter."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Créer des brigades anti-incivilités dans chaque arrondissement",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Présence quotidienne pour sanctionner dépôts sauvages, mégots et déjections canines."
+          },
+          {
+            "description_fr": "Mettre en place une collecte à domicile des gros encombrants",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Collecte sur rendez-vous pour limiter les dépôts sur trottoir et favoriser le réemploi."
+          },
+          {
+            "description_fr": "Augmenter les amendes pour dépôts sauvages",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Minimum annoncé de 500€ pour les particuliers et 1000€ pour les professionnels."
+          },
+          {
+            "description_fr": "Nommer des référents « propreté et travaux » dans chaque quartier",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Agents dédiés pour traiter rapidement les irritants du quotidien liés à la propreté et aux travaux."
+          }
+        ],
+        "connectivite_egouts": [],
+        "connectivite_metro": [
+          {
+            "description_fr": "Créer 15 nouvelles lignes de bus express",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Lignes conçues sur des itinéraires dédiés, sécurisés et accessibles, avec forte fréquence aux heures de pointe."
+          },
+          {
+            "description_fr": "Lancer un métro 24h/24 sur les lignes automatisées 1, 4 et 14",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Extension explicite de l'amplitude du métro, présentée comme un levier majeur d'offre de transport public."
+          },
+          {
+            "description_fr": "Maintenir la gratuité Navigo pour les enfants, les jeunes, certains seniors et les personnes en situation de handicap",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure tarifaire favorisant l'usage des transports publics, y compris du métro."
+          },
+          {
+            "description_fr": "Rendre les transports publics plus accessibles et plus sûrs",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Programme évoquant un travail avec l'État et la Région sur l'accessibilité, les arrêts à la demande dans les bus et le renforcement de la sécurité dans le métro."
+          }
+        ],
+        "perturbation_chantiers": [
+          {
+            "description_fr": "Déployer des référents « propreté et travaux » par quartier",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement destinée à accélérer le traitement des perturbations liées aux travaux."
+          }
+        ],
+        "implementation_capacity": [
+          {
+            "description_fr": "Ajouter 1 000 policiers municipaux",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Renforcement massif des effectifs, avec présence 24h/24 et 7j/7."
+          },
+          {
+            "description_fr": "Installer des kiosques mobiles de police municipale dans chaque arrondissement et sur les points chauds",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Dispositif de proximité pour signaler rapidement une nuisance ou une insécurité."
+          },
+          {
+            "description_fr": "Déployer 500 caméras tactiques mobiles de vidéoprotection",
+            "source_type": "official",
+            "source_url": "https://emmanuel-gregoire-2026.fr/programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Recours présenté comme ciblé et évalué, en appui aux patrouilles."
+          }
+        ]
+      }
+    },
+    "rachida_dati": {
+      "name": "Rachida Dati",
+      "party": "Les Républicains / UDI / MoDem",
+      "party_short": "LR",
+      "campaign_url": "https://rachidadati2026.com/",
+      "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.42,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "habitat_abri": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "implementation_capacity": {
+          "score": 0.5,
+          "score_label": "moderate_helpful",
+          "multiplier": 0.97
+        }
+      },
+      "policy_multiplier_overall": 0.821,
+      "source_urls": [
+        "https://rachidadati2026.com/",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+        "https://rd2026.aurestrat.fr/programme-proprete/"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: aucune mesure trouvée",
+        "pression_observee: 5 mesure(s), score=0.42",
+        "habitat_abri: 3 mesure(s), score=0.75",
+        "connectivite_egouts: aucune mesure trouvée",
+        "connectivite_metro: 4 mesure(s), score=1.0",
+        "perturbation_chantiers: aucune mesure trouvée",
+        "implementation_capacity: 2 mesure(s), score=0.5"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [],
+        "pression_observee": [
+          {
+            "description_fr": "Confier la collecte des déchets à des opérateurs privés",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Privatisation présentée comme levier d’efficacité homogène dans tous les arrondissements."
+          },
+          {
+            "description_fr": "Rendre Paris propre 24h/24, 7j/7",
+            "source_type": "official",
+            "source_url": "https://rachidadati2026.com/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Engagement central de campagne sur la propreté en continu."
+          },
+          {
+            "description_fr": "Lancer un grand plan contre la prolifération des rats",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement formulée sur le site de campagne."
+          },
+          {
+            "description_fr": "Utiliser de la glace carbonique et des pièges connectés contre les rats",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Outils explicitement cités comme dispositifs efficaces et écologiques."
+          },
+          {
+            "description_fr": "Créer des brigades de la propreté à intervention rapide",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Équipes pouvant intervenir plusieurs fois par jour dans les zones les plus fréquentées ou sur signalement."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Réorganiser la direction de la propreté et déléguer une partie des effectifs aux maires d’arrondissement",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Décentralisation partielle pour une action de proximité."
+          },
+          {
+            "description_fr": "Verbaliser fermement les incivilités avec la police municipale",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Sanction des comportements qui dégradent le cadre de vie."
+          },
+          {
+            "description_fr": "Moderniser les équipements de propreté et expérimenter l’IA pour prioriser les zones à nettoyer",
+            "source_type": "official",
+            "source_url": "https://rd2026.aurestrat.fr/programme-proprete/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Orientation explicite vers une gestion plus technologique du nettoyage urbain."
+          }
+        ],
+        "connectivite_egouts": [],
+        "connectivite_metro": [
+          {
+            "description_fr": "Présenter un plan global de mobilité à l'échelle de Paris",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Cadre général de réorganisation des déplacements urbains pouvant affecter l'accès et l'usage du métro."
+          },
+          {
+            "description_fr": "Rendre le métro accessible aux personnes handicapées en commençant par la ligne 6",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite d'accessibilité du réseau métro."
+          },
+          {
+            "description_fr": "Développer des parkings-relais connectés aux lignes de métro en périphérie",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Intermodalité explicite entre voiture et métro, avec tarif présenté comme homogène et abordable."
+          },
+          {
+            "description_fr": "Restaurer des couloirs de bus et élargir les trottoirs sur des axes structurants comme la rue de Rivoli",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Réallocation de l'espace public en faveur des transports collectifs et de l'accès piéton."
+          }
+        ],
+        "perturbation_chantiers": [],
+        "implementation_capacity": [
+          {
+            "description_fr": "Porter la police municipale à 5 000 agents armés",
+            "source_type": "official",
+            "source_url": "https://rachidadati2026.com/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Promesse explicitement affichée sur le site officiel."
+          },
+          {
+            "description_fr": "Porter la vidéoprotection à 8 000 caméras",
+            "source_type": "official",
+            "source_url": "https://rachidadati2026.com/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Objectif affiché sur le site officiel."
+          }
+        ]
+      }
+    },
+    "pierre_yves_bournazel": {
+      "name": "Pierre-Yves Bournazel",
+      "party": "Horizons / Renaissance",
+      "party_short": "Horizons",
+      "campaign_url": "https://bournazel.paris/",
+      "primary_press_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "habitat_abri": {
+          "score": 0.5,
+          "score_label": "moderate_helpful",
+          "multiplier": 0.97
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        }
+      },
+      "policy_multiplier_overall": 0.821,
+      "source_urls": [
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+        "https://bournazel.paris/engagements/securite",
+        "https://bournazel.paris/engagements/proprete"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: aucune mesure trouvée",
+        "pression_observee: 3 mesure(s), score=0.25",
+        "habitat_abri: 2 mesure(s), score=0.5",
+        "connectivite_egouts: aucune mesure trouvée",
+        "connectivite_metro: 4 mesure(s), score=1.0",
+        "perturbation_chantiers: aucune mesure trouvée",
+        "implementation_capacity: 3 mesure(s), score=0.75"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [],
+        "pression_observee": [
+          {
+            "description_fr": "Privatiser la collecte des déchets et le nettoiement des rues",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/proprete",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure centrale de son « plan propreté »."
+          },
+          {
+            "description_fr": "Mobiliser l’IA pour optimiser la collecte et le nettoiement",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/proprete",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Géolocalisation des déchets et optimisation des trajets de collecte."
+          },
+          {
+            "description_fr": "Remplacer l’ensemble des camions de collecte par des véhicules électriques",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/proprete",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure présentée pour réduire bruit et pollution."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Rendre Paris propre partout et tout le temps",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/proprete",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Objectif affiché dans son plan propreté, avec résultats visibles dès les 100 premiers jours."
+          },
+          {
+            "description_fr": "Associer les communes de première couronne à l’amélioration de la propreté",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/proprete",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mutualisation des coûts et de l’efficacité sur les enjeux qui dépassent les frontières communales."
+          }
+        ],
+        "connectivite_egouts": [],
+        "connectivite_metro": [
+          {
+            "description_fr": "Installer des feux intelligents donnant automatiquement la priorité aux bus",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure de fluidification des bus et d'amélioration des correspondances avec le métro."
+          },
+          {
+            "description_fr": "Créer trois grands corridors de bus express dans Paris",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Offre structurante de transport collectif pour soulager la congestion et améliorer l'intermodalité."
+          },
+          {
+            "description_fr": "Étendre le service nocturne des lignes 1, 4 et 14 puis d'autres lignes après automatisation",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Extension explicite de l'offre métro en soirée et la nuit."
+          },
+          {
+            "description_fr": "Accélérer l'automatisation du métro sur les lignes 7, 8 et 9",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite visant à accroître la performance du réseau métro."
+          }
+        ],
+        "perturbation_chantiers": [],
+        "implementation_capacity": [
+          {
+            "description_fr": "Créer une police municipale de proximité de 6 000 agents",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/securite",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Présence 24h/24, 7j/7, armement létal, numéro dédié 7517."
+          },
+          {
+            "description_fr": "Moderniser la vidéoprotection pour détecter les infractions et dépôts sauvages",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/securite",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Recours à de nouvelles technologies de vidéoprotection."
+          },
+          {
+            "description_fr": "Créer une brigade canine municipale et des brigades communes avec la police nationale",
+            "source_type": "official",
+            "source_url": "https://bournazel.paris/engagements/securite",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesures explicites de renforcement opérationnel."
+          }
+        ]
+      }
+    },
+    "sophia_chikirou": {
+      "name": "Sophia Chikirou",
+      "party": "La France insoumise / Nouveau Paris Populaire",
+      "party_short": "LFI",
+      "campaign_url": "https://sophiapourparis.fr/le-programme/",
+      "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.58,
+          "score_label": "moderate_helpful",
+          "multiplier": 0.97
+        },
+        "habitat_abri": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "connectivite_egouts": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "implementation_capacity": {
+          "score": 0.5,
+          "score_label": "moderate_helpful",
+          "multiplier": 0.97
+        }
+      },
+      "policy_multiplier_overall": 0.8,
+      "source_urls": [
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+        "https://sophiapourparis.fr/le-programme/"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: 1 mesure(s), score=0.25",
+        "pression_observee: 7 mesure(s), score=0.58",
+        "habitat_abri: 3 mesure(s), score=0.75",
+        "connectivite_egouts: 1 mesure(s), score=0.25",
+        "connectivite_metro: 4 mesure(s), score=1.0",
+        "perturbation_chantiers: 3 mesure(s), score=0.75",
+        "implementation_capacity: 2 mesure(s), score=0.5"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [
+          {
+            "description_fr": "Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure visant à réduire rapidement les déchets alimentaires dans l’espace public."
+          }
+        ],
+        "pression_observee": [
+          {
+            "description_fr": "Remunicipaliser 100 % du service public de la propreté à horizon 2030",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Non-renouvellement programmé des DSP après audit."
+          },
+          {
+            "description_fr": "Recruter 300 agents supplémentaires à horizon 2032",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Renforcement annoncé des équipes publiques de propreté."
+          },
+          {
+            "description_fr": "Investir 30 à 40 millions d’euros supplémentaires sur la mandature pour la propreté",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Montant explicitement annoncé dans le programme."
+          },
+          {
+            "description_fr": "Poursuivre un objectif « zéro incinération » et valoriser 100 % des biodéchets en biométhane",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Orientation explicite sur le traitement des déchets."
+          },
+          {
+            "description_fr": "Mettre en œuvre un plan de régulation éthique des populations de rongeurs",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Orientation explicite vers des méthodes non létales et structurées."
+          },
+          {
+            "description_fr": "Porter le budget dédié à 15 millions d’euros par an et intervenir sous 24h après signalement",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Objectif de réaction rapide aux alertes rongeurs."
+          },
+          {
+            "description_fr": "Privilégier des méthodes respectueuses de la sensibilité animale et réduire les sources de nourriture",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Approche explicitement non létale."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Créer un référent de quartier parmi les agents municipaux pour les questions de propreté",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Point de contact identifié par les habitants."
+          },
+          {
+            "description_fr": "Créer au moins une régie de quartier par arrondissement",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Renforcement de la gestion locale et de proximité de la propreté."
+          },
+          {
+            "description_fr": "Renforcer la collecte et le nettoyage dans l’heure après les marchés",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite liée à la propreté et à la lutte contre les déchets alimentaires au sol."
+          }
+        ],
+        "connectivite_egouts": [
+          {
+            "description_fr": "Installer des grillages anti-remontée sur 10 000 plaques d’égouts d’ici 2032",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite pour limiter la remontée de rongeurs depuis les égouts."
+          }
+        ],
+        "connectivite_metro": [
+          {
+            "description_fr": "Geler les tarifs des tickets et abonnements de transport en Île-de-France",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure tarifaire destinée à soutenir l'usage du transport public."
+          },
+          {
+            "description_fr": "S'opposer à la privatisation des transports et au démantèlement de la RATP",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Orientation explicite sur la gouvernance et la continuité du service public de transport."
+          },
+          {
+            "description_fr": "Renforcer le réseau des Traverses parisiennes et de proche banlieue",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure destinée à mieux desservir les secteurs éloignés du métro et à améliorer les correspondances."
+          },
+          {
+            "description_fr": "Augmenter la fréquence des bus et étudier des corridors continus sur grands axes",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesures explicites de renforcement de l'offre de transport collectif."
+          }
+        ],
+        "perturbation_chantiers": [
+          {
+            "description_fr": "Interdire les chantiers et travaux bruyants à partir de 20h en semaine et du samedi midi le week-end",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Restriction horaire explicite pour réduire les nuisances."
+          },
+          {
+            "description_fr": "Créer une brigade municipale du bruit équipée de sonomètres",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Brigade dédiée à la prévention, la médiation et la conciliation."
+          },
+          {
+            "description_fr": "Rendre systématiques les déviations protégées pour cyclistes et piétons lors des chantiers",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite de sécurisation des chantiers."
+          }
+        ],
+        "implementation_capacity": [
+          {
+            "description_fr": "Créer des antennes de proximité de la police municipale dans les maisons de quartier",
+            "source_type": "press",
+            "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+            "publish_date": "2026-03-12",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure aussi résumée par TF1/AFP dans la comparaison des candidats."
+          },
+          {
+            "description_fr": "Recruter 300 agents supplémentaires pour la propreté à horizon 2032",
+            "source_type": "official",
+            "source_url": "https://sophiapourparis.fr/le-programme/",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Renforcement explicite des moyens humains municipaux."
+          }
+        ]
+      }
+    },
+    "thierry_mariani": {
+      "name": "Thierry Mariani",
+      "party": "Rassemblement National / UDR",
+      "party_short": "RN",
+      "campaign_url": "https://www.mariani-2026.fr/Le-programme",
+      "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.17,
+          "score_label": "weak_or_delayed",
+          "multiplier": 1.03
+        },
+        "habitat_abri": {
+          "score": 0.5,
+          "score_label": "moderate_helpful",
+          "multiplier": 0.97
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "implementation_capacity": {
+          "score": 0.75,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        }
+      },
+      "policy_multiplier_overall": 0.8456,
+      "source_urls": [
+        "https://www.mariani-2026.fr/Le-programme",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+        "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: 1 mesure(s), score=0.25",
+        "pression_observee: 2 mesure(s), score=0.17",
+        "habitat_abri: 2 mesure(s), score=0.5",
+        "connectivite_egouts: aucune mesure trouvée",
+        "connectivite_metro: 3 mesure(s), score=0.75",
+        "perturbation_chantiers: 1 mesure(s), score=0.25",
+        "implementation_capacity: 3 mesure(s), score=0.75"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [
+          {
+            "description_fr": "Prioriser les PME-TPE dans les commandes municipales et faciliter les livraisons des commerces",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Mesures explicites sur le tissu commercial, sans volet sanitaire spécifique."
+          }
+        ],
+        "pression_observee": [
+          {
+            "description_fr": "Externaliser la collecte des déchets",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement formulée dans la rubrique urbanisme et biodiversité."
+          },
+          {
+            "description_fr": "Assurer la propreté 24h/24 en redéployant les effectifs sur le terrain",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Formulation explicite du programme."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Assurer la propreté 24h/24",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite du programme."
+          },
+          {
+            "description_fr": "Réviser le plan de circulation pour faciliter les livraisons des commerces",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure connexe sur les conditions opérationnelles du commerce et de la voirie."
+          }
+        ],
+        "connectivite_egouts": [],
+        "connectivite_metro": [
+          {
+            "description_fr": "Revoir et fluidifier les circuits de livraison pour les commerces",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Mesure de trafic urbain pouvant modifier la congestion de voirie et donc les conditions d'accès aux transports collectifs."
+          },
+          {
+            "description_fr": "Rétablir une tarification de stationnement identique dans tout Paris",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Mesure de circulation et de stationnement susceptible d'influencer l'arbitrage entre voiture et transport public."
+          },
+          {
+            "description_fr": "Adapter les plans de circulation pour mieux protéger piétons, cyclistes et automobilistes",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Réorganisation de la circulation ayant un effet indirect sur l'accessibilité urbaine et les reports modaux."
+          }
+        ],
+        "perturbation_chantiers": [
+          {
+            "description_fr": "Créer une charte renforcée de respect de l’urbanisme parisien et des bâtiments haussmanniens",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicite relevant de l’urbanisme et du cadre bâti."
+          }
+        ],
+        "implementation_capacity": [
+          {
+            "description_fr": "Renforcer les effectifs de la police municipale et multiplier les patrouilles pour intervenir 24h/24",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure principale de capacité de mise en œuvre."
+          },
+          {
+            "description_fr": "Créer 7 brigades spécialisées, dont une brigade d’action rapide et une police d’arrondissement",
+            "source_type": "official",
+            "source_url": "https://www.mariani-2026.fr/Le-programme",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans le programme."
+          },
+          {
+            "description_fr": "Armer la police municipale et augmenter la vidéoprotection",
+            "source_type": "press",
+            "source_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+            "publish_date": "2026-03-12",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Position corroborée par TF1/AFP dans le comparatif des candidats."
+          }
+        ]
+      }
+    },
+    "sarah_knafo": {
+      "name": "Sarah Knafo",
+      "party": "Reconquête !",
+      "party_short": "REC",
+      "campaign_url": "https://sarahpourparis.fr/unevilleheureuse",
+      "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+      "topic_scores": {
+        "densite_alimentaire": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "pression_observee": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "habitat_abri": {
+          "score": 0.25,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_egouts": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "connectivite_metro": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        },
+        "perturbation_chantiers": {
+          "score": 0.0,
+          "score_label": "neutral_or_unclear",
+          "multiplier": 1.0
+        },
+        "implementation_capacity": {
+          "score": 1.0,
+          "score_label": "strong_helpful",
+          "multiplier": 0.92
+        }
+      },
+      "policy_multiplier_overall": 0.8464,
+      "source_urls": [
+        "https://sarahpourparis.fr/unevilleheureuse",
+        "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic"
+      ],
+      "explanation_bullets": [
+        "densite_alimentaire: aucune mesure trouvée",
+        "pression_observee: 3 mesure(s), score=0.25",
+        "habitat_abri: 1 mesure(s), score=0.25",
+        "connectivite_egouts: aucune mesure trouvée",
+        "connectivite_metro: 4 mesure(s), score=1.0",
+        "perturbation_chantiers: aucune mesure trouvée",
+        "implementation_capacity: 4 mesure(s), score=1.0"
+      ],
+      "measures_by_topic": {
+        "densite_alimentaire": [],
+        "pression_observee": [
+          {
+            "description_fr": "Confier entièrement le ramassage des ordures ménagères au privé",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans la section « Une ville propre »."
+          },
+          {
+            "description_fr": "Confier le nettoyage de la voirie au privé",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans la section « Une ville propre »."
+          },
+          {
+            "description_fr": "Mettre en œuvre un plan anti-rats",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans la section « Une ville propre »."
+          }
+        ],
+        "habitat_abri": [
+          {
+            "description_fr": "Rendre la ville propre par privatisation du ramassage des ordures et du nettoyage de la voirie",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Le programme articule la propreté autour de ces deux leviers principaux."
+          }
+        ],
+        "connectivite_egouts": [],
+        "connectivite_metro": [
+          {
+            "description_fr": "Utiliser l'intelligence artificielle pour piloter les feux et fluidifier la circulation",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Mesure de gestion du trafic ayant un effet sur les temps de parcours et les arbitrages modaux."
+          },
+          {
+            "description_fr": "Ajouter 15 000 places de stationnement et étendre le stationnement résidentiel",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Mesure structurante de politique de mobilité favorisant l'usage de la voiture, avec effet indirect sur le recours au métro."
+          },
+          {
+            "description_fr": "Refondre la rue de Rivoli",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "medium",
+            "evidence_quote": "Réaménagement d'un axe majeur pouvant affecter les bus, le vélo, la marche et l'accès aux stations."
+          },
+          {
+            "description_fr": "Améliorer le service Vélib'",
+            "source_type": "press",
+            "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+            "publish_date": "2026-01-22",
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure de mobilité alternative ayant un effet sur l'intermodalité avec le métro."
+          }
+        ],
+        "perturbation_chantiers": [],
+        "implementation_capacity": [
+          {
+            "description_fr": "Porter les effectifs de police municipale à 8 000 agents",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans la section « Renforcer la police municipale »."
+          },
+          {
+            "description_fr": "Armer la police municipale",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement listée dans la section « Renforcer la police municipale »."
+          },
+          {
+            "description_fr": "Créer une brigade municipale montée à cheval et une brigade canine",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesures explicitement listées dans le programme."
+          },
+          {
+            "description_fr": "Déployer 500 policiers municipaux sur le réseau de transport en commun parisien",
+            "source_type": "official",
+            "source_url": "https://sarahpourparis.fr/unevilleheureuse",
+            "publish_date": null,
+            "evidence_status": "explicit_positive",
+            "confidence": "high",
+            "evidence_quote": "Mesure explicitement mentionnée dans le programme."
+          }
+        ]
+      }
+    }
+  },
+  "arrondissement_summaries": {
+    "arr:01": {
+      "arrondissement_number": 1,
+      "arrondissement_name_fr": "1er Arrondissement (Louvre)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 756.3,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 2811.1,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 2.74,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.2766,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 4.93,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 104.6002,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:01",
+          "num_restaurants": 1223,
+          "num_cafes": 124,
+          "num_bakeries": 34,
+          "num_food_places_total": 1381,
+          "food_places_per_km2": 756.3,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:01",
+          "total_complaints": 5133,
+          "rat_complaints_count": 37,
+          "waste_complaints_count": 3126,
+          "sanitation_complaints_count": 1970,
+          "waste_complaints": {
+            "count": 3126,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 102,
+              "Autres objets encombrants abandonnés": 2632,
+              "Cartons ou sacs de déchets ménagers": 392
+            }
+          },
+          "sanitation_complaints": {
+            "count": 1970,
+            "breakdown": {
+              "Épanchement d'urine": 331,
+              "Déchets et/ou salissures divers": 1222,
+              "Déjections canines": 83,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 278,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 56
+            }
+          },
+          "complaints_per_km2": 2811.1,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:01",
+          "area_greenspace_km2": 0.05,
+          "area_park_km2": 0.048,
+          "green_space_pct": 2.74,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:01",
+          "sewer_proxy_index": 0.2766,
+          "sewer_connectivity_multiplier": 1.0132,
+          "main_sewer_map_score": 0.3457,
+          "street_density_score": 0.0,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:01",
+          "num_metro_stations": 8,
+          "num_rer_stations": 1,
+          "num_train_stations": 0,
+          "num_total_stations": 9,
+          "stations_per_km2": 4.93,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:01",
+          "num_active_construction_sites": 191,
+          "breakdown": {
+            "travaux_reseau": 29,
+            "travaux_voirie": 14,
+            "construction_demolition": 148
+          },
+          "construction_sites_per_km2": 104.6002,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:02": {
+      "arrondissement_number": 2,
+      "arrondissement_name_fr": "2ème Arrondissement (Bourse)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 1471.77,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 7042.3,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 0.5,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.3864,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 6.05,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 147.1774,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:02",
+          "num_restaurants": 1300,
+          "num_cafes": 130,
+          "num_bakeries": 30,
+          "num_food_places_total": 1460,
+          "food_places_per_km2": 1471.77,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:02",
+          "total_complaints": 6986,
+          "rat_complaints_count": 11,
+          "waste_complaints_count": 5246,
+          "sanitation_complaints_count": 1729,
+          "waste_complaints": {
+            "count": 5246,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 114,
+              "Autres objets encombrants abandonnés": 4198,
+              "Cartons ou sacs de déchets ménagers": 934
+            }
+          },
+          "sanitation_complaints": {
+            "count": 1729,
+            "breakdown": {
+              "Épanchement d'urine": 234,
+              "Déchets et/ou salissures divers": 1176,
+              "Déjections canines": 136,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 136,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 47
+            }
+          },
+          "complaints_per_km2": 7042.3,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:02",
+          "area_greenspace_km2": 0.005,
+          "area_park_km2": 0.004,
+          "green_space_pct": 0.5,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:02",
+          "sewer_proxy_index": 0.3864,
+          "sewer_connectivity_multiplier": 1.0264,
+          "main_sewer_map_score": 0.3971,
+          "street_density_score": 0.3439,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:02",
+          "num_metro_stations": 6,
+          "num_rer_stations": 0,
+          "num_train_stations": 0,
+          "num_total_stations": 6,
+          "stations_per_km2": 6.05,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:02",
+          "num_active_construction_sites": 146,
+          "breakdown": {
+            "travaux_reseau": 20,
+            "travaux_voirie": 1,
+            "construction_demolition": 125
+          },
+          "construction_sites_per_km2": 147.1774,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:03": {
+      "arrondissement_number": 3,
+      "arrondissement_name_fr": "3ème Arrondissement (Temple)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 869.34,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 7830.9,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 2.42,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.5724,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 5.12,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 96.4987,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:03",
+          "num_restaurants": 874,
+          "num_cafes": 89,
+          "num_bakeries": 55,
+          "num_food_places_total": 1018,
+          "food_places_per_km2": 869.34,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:03",
+          "total_complaints": 9170,
+          "rat_complaints_count": 54,
+          "waste_complaints_count": 5808,
+          "sanitation_complaints_count": 3308,
+          "waste_complaints": {
+            "count": 5808,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 102,
+              "Autres objets encombrants abandonnés": 4760,
+              "Cartons ou sacs de déchets ménagers": 946
+            }
+          },
+          "sanitation_complaints": {
+            "count": 3308,
+            "breakdown": {
+              "Épanchement d'urine": 486,
+              "Déchets et/ou salissures divers": 2054,
+              "Déjections canines": 369,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 311,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 88
+            }
+          },
+          "complaints_per_km2": 7830.9,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:03",
+          "area_greenspace_km2": 0.028,
+          "area_park_km2": 0.026,
+          "green_space_pct": 2.42,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:03",
+          "sewer_proxy_index": 0.5724,
+          "sewer_connectivity_multiplier": 1.0487,
+          "main_sewer_map_score": 0.5801,
+          "street_density_score": 0.5418,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:03",
+          "num_metro_stations": 6,
+          "num_rer_stations": 0,
+          "num_train_stations": 0,
+          "num_total_stations": 6,
+          "stations_per_km2": 5.12,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:03",
+          "num_active_construction_sites": 113,
+          "breakdown": {
+            "travaux_reseau": 20,
+            "travaux_voirie": 0,
+            "construction_demolition": 93
+          },
+          "construction_sites_per_km2": 96.4987,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:04": {
+      "arrondissement_number": 4,
+      "arrondissement_name_fr": "4ème Arrondissement (Hôtel-de-Ville)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 605.25,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 6034.4,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 4.53,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.0889,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 3.75,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 84.9469,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:04",
+          "num_restaurants": 817,
+          "num_cafes": 114,
+          "num_bakeries": 38,
+          "num_food_places_total": 969,
+          "food_places_per_km2": 605.25,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:04",
+          "total_complaints": 9661,
+          "rat_complaints_count": 53,
+          "waste_complaints_count": 6350,
+          "sanitation_complaints_count": 3258,
+          "waste_complaints": {
+            "count": 6350,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 80,
+              "Autres objets encombrants abandonnés": 5063,
+              "Cartons ou sacs de déchets ménagers": 1207
+            }
+          },
+          "sanitation_complaints": {
+            "count": 3258,
+            "breakdown": {
+              "Épanchement d'urine": 332,
+              "Déchets et/ou salissures divers": 2206,
+              "Déjections canines": 277,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 340,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 103
+            }
+          },
+          "complaints_per_km2": 6034.4,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:04",
+          "area_greenspace_km2": 0.072,
+          "area_park_km2": 0.064,
+          "green_space_pct": 4.53,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:04",
+          "sewer_proxy_index": 0.0889,
+          "sewer_connectivity_multiplier": 0.9907,
+          "main_sewer_map_score": 0.0465,
+          "street_density_score": 0.2585,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:04",
+          "num_metro_stations": 6,
+          "num_rer_stations": 0,
+          "num_train_stations": 0,
+          "num_total_stations": 6,
+          "stations_per_km2": 3.75,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:04",
+          "num_active_construction_sites": 136,
+          "breakdown": {
+            "travaux_reseau": 20,
+            "travaux_voirie": 8,
+            "construction_demolition": 108
+          },
+          "construction_sites_per_km2": 84.9469,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:05": {
+      "arrondissement_number": 5,
+      "arrondissement_name_fr": "5ème Arrondissement (Panthéon)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 623.08,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 4273.3,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 3.66,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.001,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 3.54,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 49.1932,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:05",
+          "num_restaurants": 1364,
+          "num_cafes": 151,
+          "num_bakeries": 67,
+          "num_food_places_total": 1582,
+          "food_places_per_km2": 623.08,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:05",
+          "total_complaints": 10850,
+          "rat_complaints_count": 32,
+          "waste_complaints_count": 7254,
+          "sanitation_complaints_count": 3564,
+          "waste_complaints": {
+            "count": 7254,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 63,
+              "Autres objets encombrants abandonnés": 6629,
+              "Cartons ou sacs de déchets ménagers": 562
+            }
+          },
+          "sanitation_complaints": {
+            "count": 3564,
+            "breakdown": {
+              "Épanchement d'urine": 906,
+              "Déchets et/ou salissures divers": 1729,
+              "Déjections canines": 280,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 612,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 37
+            }
+          },
+          "complaints_per_km2": 4273.3,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:05",
+          "area_greenspace_km2": 0.093,
+          "area_park_km2": 0.083,
+          "green_space_pct": 3.66,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:05",
+          "sewer_proxy_index": 0.001,
+          "sewer_connectivity_multiplier": 0.9801,
+          "main_sewer_map_score": 0.0,
+          "street_density_score": 0.0048,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:05",
+          "num_metro_stations": 7,
+          "num_rer_stations": 2,
+          "num_train_stations": 0,
+          "num_total_stations": 9,
+          "stations_per_km2": 3.54,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:05",
+          "num_active_construction_sites": 125,
+          "breakdown": {
+            "travaux_reseau": 18,
+            "travaux_voirie": 3,
+            "construction_demolition": 104
+          },
+          "construction_sites_per_km2": 49.1932,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:06": {
+      "arrondissement_number": 6,
+      "arrondissement_name_fr": "6ème Arrondissement (Luxembourg)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 546.21,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 2251.3,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 1.48,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.5011,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 5.11,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 77.5662,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:06",
+          "num_restaurants": 1020,
+          "num_cafes": 111,
+          "num_bakeries": 45,
+          "num_food_places_total": 1176,
+          "food_places_per_km2": 546.21,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:06",
+          "total_complaints": 4847,
+          "rat_complaints_count": 16,
+          "waste_complaints_count": 3733,
+          "sanitation_complaints_count": 1098,
+          "waste_complaints": {
+            "count": 3733,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 30,
+              "Autres objets encombrants abandonnés": 3467,
+              "Cartons ou sacs de déchets ménagers": 236
+            }
+          },
+          "sanitation_complaints": {
+            "count": 1098,
+            "breakdown": {
+              "Épanchement d'urine": 115,
+              "Déchets et/ou salissures divers": 753,
+              "Déjections canines": 145,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 54,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 31
+            }
+          },
+          "complaints_per_km2": 2251.3,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:06",
+          "area_greenspace_km2": 0.032,
+          "area_park_km2": 0.029,
+          "green_space_pct": 1.48,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:06",
+          "sewer_proxy_index": 0.5011,
+          "sewer_connectivity_multiplier": 1.0401,
+          "main_sewer_map_score": 0.5617,
+          "street_density_score": 0.2585,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:06",
+          "num_metro_stations": 10,
+          "num_rer_stations": 1,
+          "num_train_stations": 0,
+          "num_total_stations": 11,
+          "stations_per_km2": 5.11,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:06",
+          "num_active_construction_sites": 167,
+          "breakdown": {
+            "travaux_reseau": 19,
+            "travaux_voirie": 1,
+            "construction_demolition": 147
+          },
+          "construction_sites_per_km2": 77.5662,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:07": {
+      "arrondissement_number": 7,
+      "arrondissement_name_fr": "7ème Arrondissement (Palais-Bourbon)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 197.75,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 1769.0,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 9.8,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.367,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.93,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 44.5205,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:07",
+          "num_restaurants": 685,
+          "num_cafes": 64,
+          "num_bakeries": 60,
+          "num_food_places_total": 809,
+          "food_places_per_km2": 197.75,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:07",
+          "total_complaints": 7237,
+          "rat_complaints_count": 19,
+          "waste_complaints_count": 4251,
+          "sanitation_complaints_count": 2967,
+          "waste_complaints": {
+            "count": 4251,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 41,
+              "Autres objets encombrants abandonnés": 3919,
+              "Cartons ou sacs de déchets ménagers": 291
+            }
+          },
+          "sanitation_complaints": {
+            "count": 2967,
+            "breakdown": {
+              "Épanchement d'urine": 98,
+              "Déchets et/ou salissures divers": 2541,
+              "Déjections canines": 150,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 104,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 74
+            }
+          },
+          "complaints_per_km2": 1769.0,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:07",
+          "area_greenspace_km2": 0.401,
+          "area_park_km2": 0.382,
+          "green_space_pct": 9.8,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:07",
+          "sewer_proxy_index": 0.367,
+          "sewer_connectivity_multiplier": 1.024,
+          "main_sewer_map_score": 0.4355,
+          "street_density_score": 0.0927,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:07",
+          "num_metro_stations": 10,
+          "num_rer_stations": 2,
+          "num_train_stations": 0,
+          "num_total_stations": 12,
+          "stations_per_km2": 2.93,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:07",
+          "num_active_construction_sites": 182,
+          "breakdown": {
+            "travaux_reseau": 20,
+            "travaux_voirie": 0,
+            "construction_demolition": 162
+          },
+          "construction_sites_per_km2": 44.5205,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:08": {
+      "arrondissement_number": 8,
+      "arrondissement_name_fr": "8ème Arrondissement (Élysée)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 568.81,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 2362.4,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 6.1,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.1411,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 4.38,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 102.7821,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:08",
+          "num_restaurants": 1987,
+          "num_cafes": 156,
+          "num_bakeries": 64,
+          "num_food_places_total": 2207,
+          "food_places_per_km2": 568.81,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:08",
+          "total_complaints": 9166,
+          "rat_complaints_count": 10,
+          "waste_complaints_count": 4499,
+          "sanitation_complaints_count": 4657,
+          "waste_complaints": {
+            "count": 4499,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 54,
+              "Autres objets encombrants abandonnés": 4072,
+              "Cartons ou sacs de déchets ménagers": 373
+            }
+          },
+          "sanitation_complaints": {
+            "count": 4657,
+            "breakdown": {
+              "Épanchement d'urine": 270,
+              "Déchets et/ou salissures divers": 3911,
+              "Déjections canines": 341,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 104,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 31
+            }
+          },
+          "complaints_per_km2": 2362.4,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:08",
+          "area_greenspace_km2": 0.237,
+          "area_park_km2": 0.228,
+          "green_space_pct": 6.1,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:08",
+          "sewer_proxy_index": 0.1411,
+          "sewer_connectivity_multiplier": 0.9969,
+          "main_sewer_map_score": 0.1136,
+          "street_density_score": 0.2511,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:08",
+          "num_metro_stations": 15,
+          "num_rer_stations": 1,
+          "num_train_stations": 1,
+          "num_total_stations": 17,
+          "stations_per_km2": 4.38,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:08",
+          "num_active_construction_sites": 399,
+          "breakdown": {
+            "travaux_reseau": 57,
+            "travaux_voirie": 42,
+            "construction_demolition": 300
+          },
+          "construction_sites_per_km2": 102.7821,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:09": {
+      "arrondissement_number": 9,
+      "arrondissement_name_fr": "9ème Arrondissement (Opéra)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 1103.22,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 8653.3,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 0.97,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.8967,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 7.36,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 119.3208,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:09",
+          "num_restaurants": 2116,
+          "num_cafes": 203,
+          "num_bakeries": 80,
+          "num_food_places_total": 2399,
+          "food_places_per_km2": 1103.22,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:09",
+          "total_complaints": 18821,
+          "rat_complaints_count": 31,
+          "waste_complaints_count": 12495,
+          "sanitation_complaints_count": 6295,
+          "waste_complaints": {
+            "count": 12495,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 290,
+              "Autres objets encombrants abandonnés": 10699,
+              "Cartons ou sacs de déchets ménagers": 1506
+            }
+          },
+          "sanitation_complaints": {
+            "count": 6295,
+            "breakdown": {
+              "Épanchement d'urine": 1986,
+              "Déchets et/ou salissures divers": 2813,
+              "Déjections canines": 694,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 615,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 187
+            }
+          },
+          "complaints_per_km2": 8653.3,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:09",
+          "area_greenspace_km2": 0.021,
+          "area_park_km2": 0.016,
+          "green_space_pct": 0.97,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:09",
+          "sewer_proxy_index": 0.8967,
+          "sewer_connectivity_multiplier": 1.0876,
+          "main_sewer_map_score": 1.0,
+          "street_density_score": 0.4837,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:09",
+          "num_metro_stations": 15,
+          "num_rer_stations": 1,
+          "num_train_stations": 0,
+          "num_total_stations": 16,
+          "stations_per_km2": 7.36,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:09",
+          "num_active_construction_sites": 260,
+          "breakdown": {
+            "travaux_reseau": 45,
+            "travaux_voirie": 7,
+            "construction_demolition": 208
+          },
+          "construction_sites_per_km2": 119.3208,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:10": {
+      "arrondissement_number": 10,
+      "arrondissement_name_fr": "10ème Arrondissement (Entrepôt)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 849.59,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 10278.4,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 2.33,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.4603,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 5.88,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 69.5021,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:10",
+          "num_restaurants": 2136,
+          "num_cafes": 224,
+          "num_bakeries": 97,
+          "num_food_places_total": 2457,
+          "food_places_per_km2": 849.59,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:10",
+          "total_complaints": 29725,
+          "rat_complaints_count": 21,
+          "waste_complaints_count": 23129,
+          "sanitation_complaints_count": 6575,
+          "waste_complaints": {
+            "count": 23129,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 368,
+              "Autres objets encombrants abandonnés": 21127,
+              "Cartons ou sacs de déchets ménagers": 1634
+            }
+          },
+          "sanitation_complaints": {
+            "count": 6575,
+            "breakdown": {
+              "Épanchement d'urine": 2030,
+              "Déchets et/ou salissures divers": 3503,
+              "Déjections canines": 507,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 436,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 99
+            }
+          },
+          "complaints_per_km2": 10278.4,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:10",
+          "area_greenspace_km2": 0.067,
+          "area_park_km2": 0.056,
+          "green_space_pct": 2.33,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:10",
+          "sewer_proxy_index": 0.4603,
+          "sewer_connectivity_multiplier": 1.0352,
+          "main_sewer_map_score": 0.5753,
+          "street_density_score": 0.0,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:10",
+          "num_metro_stations": 13,
+          "num_rer_stations": 2,
+          "num_train_stations": 2,
+          "num_total_stations": 17,
+          "stations_per_km2": 5.88,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:10",
+          "num_active_construction_sites": 201,
+          "breakdown": {
+            "travaux_reseau": 35,
+            "travaux_voirie": 15,
+            "construction_demolition": 151
+          },
+          "construction_sites_per_km2": 69.5021,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:11": {
+      "arrondissement_number": 11,
+      "arrondissement_name_fr": "11ème Arrondissement (Popincourt)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 798.36,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 8343.5,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 3.13,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.3836,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 7.1,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 87.7863,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:11",
+          "num_restaurants": 2384,
+          "num_cafes": 393,
+          "num_bakeries": 149,
+          "num_food_places_total": 2926,
+          "food_places_per_km2": 798.36,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:11",
+          "total_complaints": 30579,
+          "rat_complaints_count": 153,
+          "waste_complaints_count": 23563,
+          "sanitation_complaints_count": 6863,
+          "waste_complaints": {
+            "count": 23563,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 245,
+              "Autres objets encombrants abandonnés": 22606,
+              "Cartons ou sacs de déchets ménagers": 712
+            }
+          },
+          "sanitation_complaints": {
+            "count": 6863,
+            "breakdown": {
+              "Épanchement d'urine": 776,
+              "Déchets et/ou salissures divers": 4171,
+              "Déjections canines": 581,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 436,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 899
+            }
+          },
+          "complaints_per_km2": 8343.5,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:11",
+          "area_greenspace_km2": 0.115,
+          "area_park_km2": 0.097,
+          "green_space_pct": 3.13,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:11",
+          "sewer_proxy_index": 0.3836,
+          "sewer_connectivity_multiplier": 1.026,
+          "main_sewer_map_score": 0.3644,
+          "street_density_score": 0.4602,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:11",
+          "num_metro_stations": 25,
+          "num_rer_stations": 1,
+          "num_train_stations": 0,
+          "num_total_stations": 26,
+          "stations_per_km2": 7.1,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:11",
+          "num_active_construction_sites": 322,
+          "breakdown": {
+            "travaux_reseau": 67,
+            "travaux_voirie": 3,
+            "construction_demolition": 252
+          },
+          "construction_sites_per_km2": 87.7863,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:12": {
+      "arrondissement_number": 12,
+      "arrondissement_name_fr": "12ème Arrondissement (Reuilly)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 103.71,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 1865.2,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 64.95,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.9151,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 1.29,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 36.8512,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:12",
+          "num_restaurants": 1415,
+          "num_cafes": 152,
+          "num_bakeries": 125,
+          "num_food_places_total": 1692,
+          "food_places_per_km2": 103.71,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:12",
+          "total_complaints": 30429,
+          "rat_complaints_count": 99,
+          "waste_complaints_count": 22169,
+          "sanitation_complaints_count": 8161,
+          "waste_complaints": {
+            "count": 22169,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 221,
+              "Autres objets encombrants abandonnés": 19067,
+              "Cartons ou sacs de déchets ménagers": 2881
+            }
+          },
+          "sanitation_complaints": {
+            "count": 8161,
+            "breakdown": {
+              "Épanchement d'urine": 418,
+              "Déchets et/ou salissures divers": 6556,
+              "Déjections canines": 494,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 430,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 263
+            }
+          },
+          "complaints_per_km2": 1865.2,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:12",
+          "area_greenspace_km2": 10.596,
+          "area_park_km2": 10.452,
+          "green_space_pct": 64.95,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:12",
+          "sewer_proxy_index": 0.9151,
+          "sewer_connectivity_multiplier": 1.0898,
+          "main_sewer_map_score": 0.8938,
+          "street_density_score": 1.0,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:12",
+          "num_metro_stations": 17,
+          "num_rer_stations": 2,
+          "num_train_stations": 2,
+          "num_total_stations": 21,
+          "stations_per_km2": 1.29,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:12",
+          "num_active_construction_sites": 235,
+          "breakdown": {
+            "travaux_reseau": 58,
+            "travaux_voirie": 30,
+            "construction_demolition": 147
+          },
+          "construction_sites_per_km2": 36.8512,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:13": {
+      "arrondissement_number": 13,
+      "arrondissement_name_fr": "13ème Arrondissement (Gobelins)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 214.29,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 4680.0,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 6.04,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.3315,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.8,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 36.1041,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:13",
+          "num_restaurants": 1284,
+          "num_cafes": 108,
+          "num_bakeries": 140,
+          "num_food_places_total": 1532,
+          "food_places_per_km2": 214.29,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:13",
+          "total_complaints": 33457,
+          "rat_complaints_count": 62,
+          "waste_complaints_count": 21432,
+          "sanitation_complaints_count": 11963,
+          "waste_complaints": {
+            "count": 21432,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 107,
+              "Autres objets encombrants abandonnés": 19923,
+              "Cartons ou sacs de déchets ménagers": 1402
+            }
+          },
+          "sanitation_complaints": {
+            "count": 11963,
+            "breakdown": {
+              "Épanchement d'urine": 692,
+              "Déchets et/ou salissures divers": 9699,
+              "Déjections canines": 280,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 1142,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 150
+            }
+          },
+          "complaints_per_km2": 4680.0,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:13",
+          "area_greenspace_km2": 0.432,
+          "area_park_km2": 0.324,
+          "green_space_pct": 6.04,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:13",
+          "sewer_proxy_index": 0.3315,
+          "sewer_connectivity_multiplier": 1.0198,
+          "main_sewer_map_score": 0.3943,
+          "street_density_score": 0.0803,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:13",
+          "num_metro_stations": 17,
+          "num_rer_stations": 2,
+          "num_train_stations": 1,
+          "num_total_stations": 20,
+          "stations_per_km2": 2.8,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:13",
+          "num_active_construction_sites": 258,
+          "breakdown": {
+            "travaux_reseau": 52,
+            "travaux_voirie": 17,
+            "construction_demolition": 189
+          },
+          "construction_sites_per_km2": 36.1041,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:14": {
+      "arrondissement_number": 14,
+      "arrondissement_name_fr": "14ème Arrondissement (Observatoire)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 243.99,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 4685.0,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 10.81,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.5988,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.85,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 39.8506,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:14",
+          "num_restaurants": 1162,
+          "num_cafes": 105,
+          "num_bakeries": 103,
+          "num_food_places_total": 1370,
+          "food_places_per_km2": 243.99,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:14",
+          "total_complaints": 26306,
+          "rat_complaints_count": 49,
+          "waste_complaints_count": 21143,
+          "sanitation_complaints_count": 5114,
+          "waste_complaints": {
+            "count": 21143,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 64,
+              "Autres objets encombrants abandonnés": 20213,
+              "Cartons ou sacs de déchets ménagers": 866
+            }
+          },
+          "sanitation_complaints": {
+            "count": 5114,
+            "breakdown": {
+              "Épanchement d'urine": 570,
+              "Déchets et/ou salissures divers": 3307,
+              "Déjections canines": 683,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 310,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 244
+            }
+          },
+          "complaints_per_km2": 4685.0,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:14",
+          "area_greenspace_km2": 0.607,
+          "area_park_km2": 0.555,
+          "green_space_pct": 10.81,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:14",
+          "sewer_proxy_index": 0.5988,
+          "sewer_connectivity_multiplier": 1.0519,
+          "main_sewer_map_score": 0.6598,
+          "street_density_score": 0.355,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:14",
+          "num_metro_stations": 12,
+          "num_rer_stations": 3,
+          "num_train_stations": 1,
+          "num_total_stations": 16,
+          "stations_per_km2": 2.85,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:14",
+          "num_active_construction_sites": 224,
+          "breakdown": {
+            "travaux_reseau": 57,
+            "travaux_voirie": 5,
+            "construction_demolition": 162
+          },
+          "construction_sites_per_km2": 39.8506,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:15": {
+      "arrondissement_number": 15,
+      "arrondissement_name_fr": "15ème Arrondissement (Vaugirard)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 248.88,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 6705.6,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 9.1,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.2898,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.71,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 43.9896,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:15",
+          "num_restaurants": 1805,
+          "num_cafes": 147,
+          "num_bakeries": 162,
+          "num_food_places_total": 2114,
+          "food_places_per_km2": 248.88,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:15",
+          "total_complaints": 56957,
+          "rat_complaints_count": 163,
+          "waste_complaints_count": 48890,
+          "sanitation_complaints_count": 7904,
+          "waste_complaints": {
+            "count": 48890,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 179,
+              "Autres objets encombrants abandonnés": 43890,
+              "Cartons ou sacs de déchets ménagers": 4821
+            }
+          },
+          "sanitation_complaints": {
+            "count": 7904,
+            "breakdown": {
+              "Épanchement d'urine": 796,
+              "Déchets et/ou salissures divers": 5636,
+              "Déjections canines": 814,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 550,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 108
+            }
+          },
+          "complaints_per_km2": 6705.6,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:15",
+          "area_greenspace_km2": 0.774,
+          "area_park_km2": 0.721,
+          "green_space_pct": 9.1,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:15",
+          "sewer_proxy_index": 0.2898,
+          "sewer_connectivity_multiplier": 1.0148,
+          "main_sewer_map_score": 0.2911,
+          "street_density_score": 0.2845,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:15",
+          "num_metro_stations": 19,
+          "num_rer_stations": 3,
+          "num_train_stations": 1,
+          "num_total_stations": 23,
+          "stations_per_km2": 2.71,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:15",
+          "num_active_construction_sites": 374,
+          "breakdown": {
+            "travaux_reseau": 113,
+            "travaux_voirie": 13,
+            "construction_demolition": 248
+          },
+          "construction_sites_per_km2": 43.9896,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:16": {
+      "arrondissement_number": 16,
+      "arrondissement_name_fr": "16ème Arrondissement (Passy)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 86.37,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 1251.9,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 55.95,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 1.0,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 1.47,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 46.648,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:16",
+          "num_restaurants": 1226,
+          "num_cafes": 82,
+          "num_bakeries": 106,
+          "num_food_places_total": 1414,
+          "food_places_per_km2": 86.37,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:16",
+          "total_complaints": 20498,
+          "rat_complaints_count": 19,
+          "waste_complaints_count": 17260,
+          "sanitation_complaints_count": 3219,
+          "waste_complaints": {
+            "count": 17260,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 40,
+              "Autres objets encombrants abandonnés": 16742,
+              "Cartons ou sacs de déchets ménagers": 478
+            }
+          },
+          "sanitation_complaints": {
+            "count": 3219,
+            "breakdown": {
+              "Épanchement d'urine": 184,
+              "Déchets et/ou salissures divers": 2401,
+              "Déjections canines": 328,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 202,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 104
+            }
+          },
+          "complaints_per_km2": 1251.9,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:16",
+          "area_greenspace_km2": 9.161,
+          "area_park_km2": 9.06,
+          "green_space_pct": 55.95,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:16",
+          "sewer_proxy_index": 1.0,
+          "sewer_connectivity_multiplier": 1.1,
+          "main_sewer_map_score": 1.0,
+          "street_density_score": 1.0,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:16",
+          "num_metro_stations": 20,
+          "num_rer_stations": 4,
+          "num_train_stations": 0,
+          "num_total_stations": 24,
+          "stations_per_km2": 1.47,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:16",
+          "num_active_construction_sites": 366,
+          "breakdown": {
+            "travaux_reseau": 56,
+            "travaux_voirie": 3,
+            "construction_demolition": 307
+          },
+          "construction_sites_per_km2": 46.648,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:17": {
+      "arrondissement_number": 17,
+      "arrondissement_name_fr": "17ème Arrondissement (Batignolles-Monceau)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 414.71,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 9497.6,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 8.51,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.4436,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 3.7,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 55.2126,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:17",
+          "num_restaurants": 2021,
+          "num_cafes": 180,
+          "num_bakeries": 150,
+          "num_food_places_total": 2351,
+          "food_places_per_km2": 414.71,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:17",
+          "total_complaints": 53842,
+          "rat_complaints_count": 73,
+          "waste_complaints_count": 35040,
+          "sanitation_complaints_count": 18729,
+          "waste_complaints": {
+            "count": 35040,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 189,
+              "Autres objets encombrants abandonnés": 32836,
+              "Cartons ou sacs de déchets ménagers": 2015
+            }
+          },
+          "sanitation_complaints": {
+            "count": 18729,
+            "breakdown": {
+              "Épanchement d'urine": 544,
+              "Déchets et/ou salissures divers": 15737,
+              "Déjections canines": 887,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 1196,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 365
+            }
+          },
+          "complaints_per_km2": 9497.6,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:17",
+          "area_greenspace_km2": 0.483,
+          "area_park_km2": 0.405,
+          "green_space_pct": 8.51,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:17",
+          "sewer_proxy_index": 0.4436,
+          "sewer_connectivity_multiplier": 1.0332,
+          "main_sewer_map_score": 0.3349,
+          "street_density_score": 0.8784,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:17",
+          "num_metro_stations": 18,
+          "num_rer_stations": 2,
+          "num_train_stations": 1,
+          "num_total_stations": 21,
+          "stations_per_km2": 3.7,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:17",
+          "num_active_construction_sites": 313,
+          "breakdown": {
+            "travaux_reseau": 51,
+            "travaux_voirie": 10,
+            "construction_demolition": 252
+          },
+          "construction_sites_per_km2": 55.2126,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:18": {
+      "arrondissement_number": 18,
+      "arrondissement_name_fr": "18ème Arrondissement (Buttes-Montmartre)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 456.64,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 7435.3,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 7.83,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.8363,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.84,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 56.5377,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:18",
+          "num_restaurants": 2251,
+          "num_cafes": 296,
+          "num_bakeries": 191,
+          "num_food_places_total": 2738,
+          "food_places_per_km2": 456.64,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:18",
+          "total_complaints": 44582,
+          "rat_complaints_count": 83,
+          "waste_complaints_count": 34344,
+          "sanitation_complaints_count": 10155,
+          "waste_complaints": {
+            "count": 34344,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 585,
+              "Autres objets encombrants abandonnés": 32824,
+              "Cartons ou sacs de déchets ménagers": 935
+            }
+          },
+          "sanitation_complaints": {
+            "count": 10155,
+            "breakdown": {
+              "Épanchement d'urine": 1470,
+              "Déchets et/ou salissures divers": 7390,
+              "Déjections canines": 574,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 247,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 474
+            }
+          },
+          "complaints_per_km2": 7435.3,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:18",
+          "area_greenspace_km2": 0.469,
+          "area_park_km2": 0.389,
+          "green_space_pct": 7.83,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:18",
+          "sewer_proxy_index": 0.8363,
+          "sewer_connectivity_multiplier": 1.0804,
+          "main_sewer_map_score": 0.9931,
+          "street_density_score": 0.209,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:18",
+          "num_metro_stations": 17,
+          "num_rer_stations": 0,
+          "num_train_stations": 0,
+          "num_total_stations": 17,
+          "stations_per_km2": 2.84,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:18",
+          "num_active_construction_sites": 339,
+          "breakdown": {
+            "travaux_reseau": 70,
+            "travaux_voirie": 4,
+            "construction_demolition": 265
+          },
+          "construction_sites_per_km2": 56.5377,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:19": {
+      "arrondissement_number": 19,
+      "arrondissement_name_fr": "19ème Arrondissement (Buttes-Chaumont)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 227.89,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 6226.4,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 9.53,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.0091,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.65,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 24.6095,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:19",
+          "num_restaurants": 1277,
+          "num_cafes": 146,
+          "num_bakeries": 125,
+          "num_food_places_total": 1548,
+          "food_places_per_km2": 227.89,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:19",
+          "total_complaints": 42296,
+          "rat_complaints_count": 52,
+          "waste_complaints_count": 36042,
+          "sanitation_complaints_count": 6202,
+          "waste_complaints": {
+            "count": 36042,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 76,
+              "Autres objets encombrants abandonnés": 35260,
+              "Cartons ou sacs de déchets ménagers": 706
+            }
+          },
+          "sanitation_complaints": {
+            "count": 6202,
+            "breakdown": {
+              "Épanchement d'urine": 1584,
+              "Déchets et/ou salissures divers": 3819,
+              "Déjections canines": 330,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 185,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 284
+            }
+          },
+          "complaints_per_km2": 6226.4,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:19",
+          "area_greenspace_km2": 0.647,
+          "area_park_km2": 0.52,
+          "green_space_pct": 9.53,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:19",
+          "sewer_proxy_index": 0.0091,
+          "sewer_connectivity_multiplier": 0.9811,
+          "main_sewer_map_score": 0.0,
+          "street_density_score": 0.0457,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:19",
+          "num_metro_stations": 17,
+          "num_rer_stations": 1,
+          "num_train_stations": 0,
+          "num_total_stations": 18,
+          "stations_per_km2": 2.65,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:19",
+          "num_active_construction_sites": 167,
+          "breakdown": {
+            "travaux_reseau": 12,
+            "travaux_voirie": 15,
+            "construction_demolition": 140
+          },
+          "construction_sites_per_km2": 24.6095,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    },
+    "arr:20": {
+      "arrondissement_number": 20,
+      "arrondissement_name_fr": "20ème Arrondissement (Ménilmontant)",
+      "factors": {
+        "food_density": {
+          "factor_label_fr": "Densité alimentaire",
+          "raw_value": 274.78,
+          "raw_unit": "food_places/km²",
+          "source": "INSEE SIRENE March 2026 (data.gouv.fr)"
+        },
+        "observed_pressure": {
+          "factor_label_fr": "Pression observée",
+          "raw_value": 7758.8,
+          "raw_unit": "complaints/km²",
+          "source": "DansMaRue - Open Data Paris"
+        },
+        "shelter_habitat": {
+          "factor_label_fr": "Habitat-abri",
+          "raw_value": 15.56,
+          "raw_unit": "%",
+          "source": "Open Data Paris - Espaces verts et assimilés"
+        },
+        "sewer_connectivity": {
+          "factor_label_fr": "Connectivité des égouts",
+          "raw_value": 0.0757,
+          "raw_unit": "index (0-1)",
+          "source": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "metro_connectivity": {
+          "factor_label_fr": "Connectivité du métro",
+          "raw_value": 2.84,
+          "raw_unit": "stations/km²",
+          "source": "Arrêts et lignes - Île-de-France Mobilités"
+        },
+        "construction_disruption": {
+          "factor_label_fr": "Perturbation des chantiers",
+          "raw_value": 39.1043,
+          "raw_unit": "sites/km²",
+          "source": "Chantiers à Paris - Open Data Paris"
+        }
+      },
+      "evidence_nodes": {
+        "Restaurants": {
+          "record_id": "restaurant:arr:20",
+          "num_restaurants": 1301,
+          "num_cafes": 184,
+          "num_bakeries": 159,
+          "num_food_places_total": 1644,
+          "food_places_per_km2": 274.78,
+          "year_reference": 2026,
+          "source_dataset_name": "INSEE SIRENE March 2026 (data.gouv.fr)",
+          "source_url": "https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret/"
+        },
+        "Plaintes": {
+          "arrondissement_id": "arr:20",
+          "total_complaints": 46421,
+          "rat_complaints_count": 64,
+          "waste_complaints_count": 35977,
+          "sanitation_complaints_count": 10380,
+          "waste_complaints": {
+            "count": 35977,
+            "breakdown": {
+              "Bac roulant à ordures ménagères": 330,
+              "Autres objets encombrants abandonnés": 31077,
+              "Cartons ou sacs de déchets ménagers": 4570
+            }
+          },
+          "sanitation_complaints": {
+            "count": 10380,
+            "breakdown": {
+              "Épanchement d'urine": 304,
+              "Déchets et/ou salissures divers": 8284,
+              "Déjections canines": 650,
+              "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 425,
+              "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 717
+            }
+          },
+          "complaints_per_km2": 7758.8,
+          "year_reference": 2025,
+          "source_dataset_name": "DansMaRue - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/"
+        },
+        "Espaces verts": {
+          "record_id": "greenspace:arr:20",
+          "area_greenspace_km2": 0.931,
+          "area_park_km2": 0.765,
+          "green_space_pct": 15.56,
+          "year_reference": 2026,
+          "source_dataset_name": "Open Data Paris - Espaces verts et assimilés",
+          "source_url": "https://opendata.paris.fr/explore/dataset/espaces_verts/"
+        },
+        "Égouts": {
+          "arrondissement_id": "arr:20",
+          "sewer_proxy_index": 0.0757,
+          "sewer_connectivity_multiplier": 0.9891,
+          "main_sewer_map_score": 0.0055,
+          "street_density_score": 0.3562,
+          "confidence": "low_to_medium",
+          "source_dataset_name": "Ville de Paris, APUR, Institut Paris Région"
+        },
+        "Stations": {
+          "record_id": "metro:arr:20",
+          "num_metro_stations": 17,
+          "num_rer_stations": 0,
+          "num_train_stations": 0,
+          "num_total_stations": 17,
+          "stations_per_km2": 2.84,
+          "year_reference": 2026,
+          "source_dataset_name": "Arrêts et lignes - Île-de-France Mobilités",
+          "source_url": "https://data.iledefrance-mobilites.fr/explore/dataset/arrets-lignes"
+        },
+        "Chantiers": {
+          "record_id": "construction:arr:20",
+          "num_active_construction_sites": 234,
+          "breakdown": {
+            "travaux_reseau": 66,
+            "travaux_voirie": 6,
+            "construction_demolition": 162
+          },
+          "construction_sites_per_km2": 39.1043,
+          "year_reference": 2026,
+          "source_dataset_name": "Chantiers à Paris - Open Data Paris",
+          "source_url": "https://opendata.paris.fr/explore/dataset/chantiers-a-paris/"
+        }
+      }
+    }
+  }
+}

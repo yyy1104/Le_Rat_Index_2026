@@ -1,0 +1,655 @@
+{
+  "metadata": {
+    "title": "Paris Arrondissements - DansMaRue Complaints Data",
+    "description": "Rat, waste, and sanitation complaints by arrondissement from DansMaRue dataset",
+    "source": "Open Data Paris - DansMaRue dataset",
+    "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+    "snapshot_date": "2025-01-13",
+    "collection_method": "API fetch from Open Data Paris v2.1",
+    "record_count": 20,
+    "schema_version": "1.0",
+    "data_quality_note": "Data represents complaints reported through DansMaRue platform. Not all complaints may be categorized by arrondissement in source data."
+  },
+  "data": [
+    {
+      "arrondissement_id": "arr:01",
+      "arrondissement_number": 1,
+      "arrondissement_name_fr": "1er Arrondissement (Louvre)",
+      "total_complaints": 5133,
+      "rat_complaints": 37,
+      "waste_complaints": {
+        "count": 3126,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 102,
+          "Autres objets encombrants abandonnés": 2632,
+          "Cartons ou sacs de déchets ménagers": 392
+        }
+      },
+      "sanitation_complaints": {
+        "count": 1970,
+        "breakdown": {
+          "Épanchement d'urine": 331,
+          "Déchets et/ou salissures divers": 1222,
+          "Déjections canines": 83,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 278,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 56
+        }
+      },
+      "complaints_per_km2": 2811.1,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Central tourist area with high foot traffic"
+    },
+    {
+      "arrondissement_id": "arr:02",
+      "arrondissement_number": 2,
+      "arrondissement_name_fr": "2ème Arrondissement (Bourse)",
+      "total_complaints": 6986,
+      "rat_complaints": 11,
+      "waste_complaints": {
+        "count": 5246,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 114,
+          "Autres objets encombrants abandonnés": 4198,
+          "Cartons ou sacs de déchets ménagers": 934
+        }
+      },
+      "sanitation_complaints": {
+        "count": 1729,
+        "breakdown": {
+          "Épanchement d'urine": 234,
+          "Déchets et/ou salissures divers": 1176,
+          "Déjections canines": 136,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 136,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 47
+        }
+      },
+      "complaints_per_km2": 7042.3,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Business district with commercial waste challenges"
+    },
+    {
+      "arrondissement_id": "arr:03",
+      "arrondissement_number": 3,
+      "arrondissement_name_fr": "3ème Arrondissement (Temple)",
+      "total_complaints": 9170,
+      "rat_complaints": 54,
+      "waste_complaints": {
+        "count": 5808,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 102,
+          "Autres objets encombrants abandonnés": 4760,
+          "Cartons ou sacs de déchets ménagers": 946
+        }
+      },
+      "sanitation_complaints": {
+        "count": 3308,
+        "breakdown": {
+          "Épanchement d'urine": 486,
+          "Déchets et/ou salissures divers": 2054,
+          "Déjections canines": 369,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 311,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 88
+        }
+      },
+      "complaints_per_km2": 7830.9,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Historic Marais area with dense housing"
+    },
+    {
+      "arrondissement_id": "arr:04",
+      "arrondissement_number": 4,
+      "arrondissement_name_fr": "4ème Arrondissement (Hôtel-de-Ville)",
+      "total_complaints": 9661,
+      "rat_complaints": 53,
+      "waste_complaints": {
+        "count": 6350,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 80,
+          "Autres objets encombrants abandonnés": 5063,
+          "Cartons ou sacs de déchets ménagers": 1207
+        }
+      },
+      "sanitation_complaints": {
+        "count": 3258,
+        "breakdown": {
+          "Épanchement d'urine": 332,
+          "Déchets et/ou salissures divers": 2206,
+          "Déjections canines": 277,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 340,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 103
+        }
+      },
+      "complaints_per_km2": 6034.4,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Historic center with high tourist density"
+    },
+    {
+      "arrondissement_id": "arr:05",
+      "arrondissement_number": 5,
+      "arrondissement_name_fr": "5ème Arrondissement (Panthéon)",
+      "total_complaints": 10850,
+      "rat_complaints": 32,
+      "waste_complaints": {
+        "count": 7254,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 63,
+          "Autres objets encombrants abandonnés": 6629,
+          "Cartons ou sacs de déchets ménagers": 562
+        }
+      },
+      "sanitation_complaints": {
+        "count": 3564,
+        "breakdown": {
+          "Épanchement d'urine": 906,
+          "Déchets et/ou salissures divers": 1729,
+          "Déjections canines": 280,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 612,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 37
+        }
+      },
+      "complaints_per_km2": 4273.3,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Latin Quarter with university presence"
+    },
+    {
+      "arrondissement_id": "arr:06",
+      "arrondissement_number": 6,
+      "arrondissement_name_fr": "6ème Arrondissement (Luxembourg)",
+      "total_complaints": 4847,
+      "rat_complaints": 16,
+      "waste_complaints": {
+        "count": 3733,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 30,
+          "Autres objets encombrants abandonnés": 3467,
+          "Cartons ou sacs de déchets ménagers": 236
+        }
+      },
+      "sanitation_complaints": {
+        "count": 1098,
+        "breakdown": {
+          "Épanchement d'urine": 115,
+          "Déchets et/ou salissures divers": 753,
+          "Déjections canines": 145,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 54,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 31
+        }
+      },
+      "complaints_per_km2": 2251.3,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Affluent residential area with lower complaint rate"
+    },
+    {
+      "arrondissement_id": "arr:07",
+      "arrondissement_number": 7,
+      "arrondissement_name_fr": "7ème Arrondissement (Palais-Bourbon)",
+      "total_complaints": 7237,
+      "rat_complaints": 19,
+      "waste_complaints": {
+        "count": 4251,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 41,
+          "Autres objets encombrants abandonnés": 3919,
+          "Cartons ou sacs de déchets ménagers": 291
+        }
+      },
+      "sanitation_complaints": {
+        "count": 2967,
+        "breakdown": {
+          "Épanchement d'urine": 98,
+          "Déchets et/ou salissures divers": 2541,
+          "Déjections canines": 150,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 104,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 74
+        }
+      },
+      "complaints_per_km2": 1769.0,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Lowest complaint density - prestigious residential area"
+    },
+    {
+      "arrondissement_id": "arr:08",
+      "arrondissement_number": 8,
+      "arrondissement_name_fr": "8ème Arrondissement (Élysée)",
+      "total_complaints": 9166,
+      "rat_complaints": 10,
+      "waste_complaints": {
+        "count": 4499,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 54,
+          "Autres objets encombrants abandonnés": 4072,
+          "Cartons ou sacs de déchets ménagers": 373
+        }
+      },
+      "sanitation_complaints": {
+        "count": 4657,
+        "breakdown": {
+          "Épanchement d'urine": 270,
+          "Déchets et/ou salissures divers": 3911,
+          "Déjections canines": 341,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 104,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 31
+        }
+      },
+      "complaints_per_km2": 2362.4,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Commercial and tourist area - Champs-Élysées"
+    },
+    {
+      "arrondissement_id": "arr:09",
+      "arrondissement_number": 9,
+      "arrondissement_name_fr": "9ème Arrondissement (Opéra)",
+      "total_complaints": 18821,
+      "rat_complaints": 31,
+      "waste_complaints": {
+        "count": 12495,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 290,
+          "Autres objets encombrants abandonnés": 10699,
+          "Cartons ou sacs de déchets ménagers": 1506
+        }
+      },
+      "sanitation_complaints": {
+        "count": 6295,
+        "breakdown": {
+          "Épanchement d'urine": 1986,
+          "Déchets et/ou salissures divers": 2813,
+          "Déjections canines": 694,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 615,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 187
+        }
+      },
+      "complaints_per_km2": 8653.3,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Dense commercial and residential mix"
+    },
+    {
+      "arrondissement_id": "arr:10",
+      "arrondissement_number": 10,
+      "arrondissement_name_fr": "10ème Arrondissement (Entrepôt)",
+      "total_complaints": 29725,
+      "rat_complaints": 21,
+      "waste_complaints": {
+        "count": 23129,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 368,
+          "Autres objets encombrants abandonnés": 21127,
+          "Cartons ou sacs de déchets ménagers": 1634
+        }
+      },
+      "sanitation_complaints": {
+        "count": 6575,
+        "breakdown": {
+          "Épanchement d'urine": 2030,
+          "Déchets et/ou salissures divers": 3503,
+          "Déjections canines": 507,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 436,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 99
+        }
+      },
+      "complaints_per_km2": 10278.4,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Canal Saint-Martin area - higher rat activity near water"
+    },
+    {
+      "arrondissement_id": "arr:11",
+      "arrondissement_number": 11,
+      "arrondissement_name_fr": "11ème Arrondissement (Popincourt)",
+      "total_complaints": 30579,
+      "rat_complaints": 153,
+      "waste_complaints": {
+        "count": 23563,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 245,
+          "Autres objets encombrants abandonnés": 22606,
+          "Cartons ou sacs de déchets ménagers": 712
+        }
+      },
+      "sanitation_complaints": {
+        "count": 6863,
+        "breakdown": {
+          "Épanchement d'urine": 776,
+          "Déchets et/ou salissures divers": 4171,
+          "Déjections canines": 581,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 436,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 899
+        }
+      },
+      "complaints_per_km2": 8343.5,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "High nightlife area with restaurant waste"
+    },
+    {
+      "arrondissement_id": "arr:12",
+      "arrondissement_number": 12,
+      "arrondissement_name_fr": "12ème Arrondissement (Reuilly)",
+      "total_complaints": 30429,
+      "rat_complaints": 99,
+      "waste_complaints": {
+        "count": 22169,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 221,
+          "Autres objets encombrants abandonnés": 19067,
+          "Cartons ou sacs de déchets ménagers": 2881
+        }
+      },
+      "sanitation_complaints": {
+        "count": 8161,
+        "breakdown": {
+          "Épanchement d'urine": 418,
+          "Déchets et/ou salissures divers": 6556,
+          "Déjections canines": 494,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 430,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 263
+        }
+      },
+      "complaints_per_km2": 1865.2,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Low density due to large park area (Bois de Vincennes)"
+    },
+    {
+      "arrondissement_id": "arr:13",
+      "arrondissement_number": 13,
+      "arrondissement_name_fr": "13ème Arrondissement (Gobelins)",
+      "total_complaints": 33457,
+      "rat_complaints": 62,
+      "waste_complaints": {
+        "count": 21432,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 107,
+          "Autres objets encombrants abandonnés": 19923,
+          "Cartons ou sacs de déchets ménagers": 1402
+        }
+      },
+      "sanitation_complaints": {
+        "count": 11963,
+        "breakdown": {
+          "Épanchement d'urine": 692,
+          "Déchets et/ou salissures divers": 9699,
+          "Déjections canines": 280,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 1142,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 150
+        }
+      },
+      "complaints_per_km2": 4680.0,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Chinatown area with unique waste patterns"
+    },
+    {
+      "arrondissement_id": "arr:14",
+      "arrondissement_number": 14,
+      "arrondissement_name_fr": "14ème Arrondissement (Observatoire)",
+      "total_complaints": 26306,
+      "rat_complaints": 49,
+      "waste_complaints": {
+        "count": 21143,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 64,
+          "Autres objets encombrants abandonnés": 20213,
+          "Cartons ou sacs de déchets ménagers": 866
+        }
+      },
+      "sanitation_complaints": {
+        "count": 5114,
+        "breakdown": {
+          "Épanchement d'urine": 570,
+          "Déchets et/ou salissures divers": 3307,
+          "Déjections canines": 683,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 310,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 244
+        }
+      },
+      "complaints_per_km2": 4685.0,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Residential area with Montparnasse"
+    },
+    {
+      "arrondissement_id": "arr:15",
+      "arrondissement_number": 15,
+      "arrondissement_name_fr": "15ème Arrondissement (Vaugirard)",
+      "total_complaints": 56957,
+      "rat_complaints": 163,
+      "waste_complaints": {
+        "count": 48890,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 179,
+          "Autres objets encombrants abandonnés": 43890,
+          "Cartons ou sacs de déchets ménagers": 4821
+        }
+      },
+      "sanitation_complaints": {
+        "count": 7904,
+        "breakdown": {
+          "Épanchement d'urine": 796,
+          "Déchets et/ou salissures divers": 5636,
+          "Déjections canines": 814,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 550,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 108
+        }
+      },
+      "complaints_per_km2": 6705.6,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Lowest per-km2 rate due to large area"
+    },
+    {
+      "arrondissement_id": "arr:16",
+      "arrondissement_number": 16,
+      "arrondissement_name_fr": "16ème Arrondissement (Passy)",
+      "total_complaints": 20498,
+      "rat_complaints": 19,
+      "waste_complaints": {
+        "count": 17260,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 40,
+          "Autres objets encombrants abandonnés": 16742,
+          "Cartons ou sacs de déchets ménagers": 478
+        }
+      },
+      "sanitation_complaints": {
+        "count": 3219,
+        "breakdown": {
+          "Épanchement d'urine": 184,
+          "Déchets et/ou salissures divers": 2401,
+          "Déjections canines": 328,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 202,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 104
+        }
+      },
+      "complaints_per_km2": 1251.9,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Affluent residential - Bois de Boulogne included in area"
+    },
+    {
+      "arrondissement_id": "arr:17",
+      "arrondissement_number": 17,
+      "arrondissement_name_fr": "17ème Arrondissement (Batignolles-Monceau)",
+      "total_complaints": 53842,
+      "rat_complaints": 73,
+      "waste_complaints": {
+        "count": 35040,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 189,
+          "Autres objets encombrants abandonnés": 32836,
+          "Cartons ou sacs de déchets ménagers": 2015
+        }
+      },
+      "sanitation_complaints": {
+        "count": 18729,
+        "breakdown": {
+          "Épanchement d'urine": 544,
+          "Déchets et/ou salissures divers": 15737,
+          "Déjections canines": 887,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 1196,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 365
+        }
+      },
+      "complaints_per_km2": 9497.6,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Mixed residential with Batignolles development"
+    },
+    {
+      "arrondissement_id": "arr:18",
+      "arrondissement_number": 18,
+      "arrondissement_name_fr": "18ème Arrondissement (Buttes-Montmartre)",
+      "total_complaints": 44582,
+      "rat_complaints": 83,
+      "waste_complaints": {
+        "count": 34344,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 585,
+          "Autres objets encombrants abandonnés": 32824,
+          "Cartons ou sacs de déchets ménagers": 935
+        }
+      },
+      "sanitation_complaints": {
+        "count": 10155,
+        "breakdown": {
+          "Épanchement d'urine": 1470,
+          "Déchets et/ou salissures divers": 7390,
+          "Déjections canines": 574,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 247,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 474
+        }
+      },
+      "complaints_per_km2": 7435.3,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Highest absolute complaints - dense population"
+    },
+    {
+      "arrondissement_id": "arr:19",
+      "arrondissement_number": 19,
+      "arrondissement_name_fr": "19ème Arrondissement (Buttes-Chaumont)",
+      "total_complaints": 42296,
+      "rat_complaints": 52,
+      "waste_complaints": {
+        "count": 36042,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 76,
+          "Autres objets encombrants abandonnés": 35260,
+          "Cartons ou sacs de déchets ménagers": 706
+        }
+      },
+      "sanitation_complaints": {
+        "count": 6202,
+        "breakdown": {
+          "Épanchement d'urine": 1584,
+          "Déchets et/ou salissures divers": 3819,
+          "Déjections canines": 330,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 185,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 284
+        }
+      },
+      "complaints_per_km2": 6226.4,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "Diverse residential with large park area"
+    },
+    {
+      "arrondissement_id": "arr:20",
+      "arrondissement_number": 20,
+      "arrondissement_name_fr": "20ème Arrondissement (Ménilmontant)",
+      "total_complaints": 46421,
+      "rat_complaints": 64,
+      "waste_complaints": {
+        "count": 35977,
+        "breakdown": {
+          "Bac roulant à ordures ménagères": 330,
+          "Autres objets encombrants abandonnés": 31077,
+          "Cartons ou sacs de déchets ménagers": 4570
+        }
+      },
+      "sanitation_complaints": {
+        "count": 10380,
+        "breakdown": {
+          "Épanchement d'urine": 304,
+          "Déchets et/ou salissures divers": 8284,
+          "Déjections canines": 650,
+          "Propreté des équipements de collecte des déchets : Poubelle de rue sale ou débordante": 425,
+          "Propreté du sol : Déchets et/ou salissures en pied d'arbre, dans une jardinière ou un espace végétalisé": 717
+        }
+      },
+      "complaints_per_km2": 7758.8,
+      "year_reference": 2025,
+      "source_dataset_name": "DansMaRue - Open Data Paris",
+      "source_url": "https://opendata.paris.fr/explore/dataset/dans-ma-rue/",
+      "snapshot_date": "2025-01-13",
+      "collection_method": "API fetch with arrondissement aggregation",
+      "note": "High rat activity in traditional working-class area"
+    }
+  ]
+}

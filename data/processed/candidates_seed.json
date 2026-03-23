@@ -1,0 +1,68 @@
+[
+  {
+    "candidate_id": "emmanuel_gregoire",
+    "name": "Emmanuel Grégoire",
+    "party": "Parti socialiste / Gauche unie",
+    "party_short": "PS",
+    "campaign_url": "https://emmanuel-gregoire-2026.fr/programme/",
+    "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+    "color_hex": "#FF6B6B",
+    "policy_multiplier_overall": 0.8,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  },
+  {
+    "candidate_id": "rachida_dati",
+    "name": "Rachida Dati",
+    "party": "Les Républicains / UDI / MoDem",
+    "party_short": "LR",
+    "campaign_url": "https://rachidadati2026.com/",
+    "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+    "color_hex": "#4A90D9",
+    "policy_multiplier_overall": 0.821,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  },
+  {
+    "candidate_id": "pierre_yves_bournazel",
+    "name": "Pierre-Yves Bournazel",
+    "party": "Horizons / Renaissance",
+    "party_short": "Horizons",
+    "campaign_url": "https://bournazel.paris/",
+    "primary_press_url": "https://www.sortiraparis.com/en/news/in-paris/articles/339882-2026-paris-municipal-elections-candidates-proposals-on-mobility-and-traffic",
+    "color_hex": "#FF9F1C",
+    "policy_multiplier_overall": 0.821,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  },
+  {
+    "candidate_id": "sophia_chikirou",
+    "name": "Sophia Chikirou",
+    "party": "La France insoumise / Nouveau Paris Populaire",
+    "party_short": "LFI",
+    "campaign_url": "https://sophiapourparis.fr/le-programme/",
+    "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+    "color_hex": "#D62828",
+    "policy_multiplier_overall": 0.8,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  },
+  {
+    "candidate_id": "thierry_mariani",
+    "name": "Thierry Mariani",
+    "party": "Rassemblement National / UDR",
+    "party_short": "RN",
+    "campaign_url": "https://www.mariani-2026.fr/Le-programme",
+    "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+    "color_hex": "#1B2A4A",
+    "policy_multiplier_overall": 0.8456,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  },
+  {
+    "candidate_id": "sarah_knafo",
+    "name": "Sarah Knafo",
+    "party": "Reconquête !",
+    "party_short": "REC",
+    "campaign_url": "https://sarahpourparis.fr/unevilleheureuse",
+    "primary_press_url": "https://www.tf1info.fr/elections/elections-municipales-2026-securite-proprete-logement-qui-propose-quoi-rachida-dati-pierre-yves-bournazel-emmanuel-gregoire-sophia-chikiroua-sarah-knafo-thierry-mariani-paris-2429799.html",
+    "color_hex": "#6A0DAD",
+    "policy_multiplier_overall": 0.8464,
+    "notes": "Only measures with explicit support from an official campaign page or a strong corroborating media source were retained. Unsupported seed items were not carried over."
+  }
+]

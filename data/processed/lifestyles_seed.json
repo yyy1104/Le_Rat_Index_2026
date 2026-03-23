@@ -1,0 +1,47 @@
+[
+  {
+    "lifestyle_id": "tourist",
+    "label_en": "Tourist",
+    "label_fr": "Touriste",
+    "outings_per_year": 30,
+    "exposure_multiplier": 1.20,
+    "peak_hours": [10, 14, 18],
+    "description_fr": "Visiteur occasionnel, principalement dans les zones touristiques"
+  },
+  {
+    "lifestyle_id": "commuter",
+    "label_en": "Commuter",
+    "label_fr": "Navetteur",
+    "outings_per_year": 250,
+    "exposure_multiplier": 1.10,
+    "peak_hours": [8, 18],
+    "description_fr": "Trajet quotidien domicile-travail, transports en commun"
+  },
+  {
+    "lifestyle_id": "resident_active",
+    "label_en": "Active Resident",
+    "label_fr": "Résident actif",
+    "outings_per_year": 365,
+    "exposure_multiplier": 1.00,
+    "peak_hours": [7, 12, 19],
+    "description_fr": "Habitant actif, sorties quotidiennes variées"
+  },
+  {
+    "lifestyle_id": "night_owl",
+    "label_en": "Night Owl",
+    "label_fr": "Noctambule",
+    "outings_per_year": 150,
+    "exposure_multiplier": 1.30,
+    "peak_hours": [22, 0, 2],
+    "description_fr": "Sorties nocturnes fréquentes, bars et restaurants"
+  },
+  {
+    "lifestyle_id": "homebody",
+    "label_en": "Homebody",
+    "label_fr": "Casanier",
+    "outings_per_year": 60,
+    "exposure_multiplier": 0.80,
+    "peak_hours": [12, 17],
+    "description_fr": "Peu de sorties, principalement pour courses et promenades"
+  }
+]

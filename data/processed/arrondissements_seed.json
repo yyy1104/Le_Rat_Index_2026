@@ -1,0 +1,142 @@
+[
+  {
+    "arrondissement_id": "arr:01",
+    "number": 1,
+    "name_fr": "1er Arrondissement (Louvre)",
+    "area_km2": 1.826,
+    "label_short": "1er"
+  },
+  {
+    "arrondissement_id": "arr:02",
+    "number": 2,
+    "name_fr": "2ème Arrondissement (Bourse)",
+    "area_km2": 0.992,
+    "label_short": "2e"
+  },
+  {
+    "arrondissement_id": "arr:03",
+    "number": 3,
+    "name_fr": "3ème Arrondissement (Temple)",
+    "area_km2": 1.171,
+    "label_short": "3e"
+  },
+  {
+    "arrondissement_id": "arr:04",
+    "number": 4,
+    "name_fr": "4ème Arrondissement (Hôtel-de-Ville)",
+    "area_km2": 1.601,
+    "label_short": "4e"
+  },
+  {
+    "arrondissement_id": "arr:05",
+    "number": 5,
+    "name_fr": "5ème Arrondissement (Panthéon)",
+    "area_km2": 2.539,
+    "label_short": "5e"
+  },
+  {
+    "arrondissement_id": "arr:06",
+    "number": 6,
+    "name_fr": "6ème Arrondissement (Luxembourg)",
+    "area_km2": 2.153,
+    "label_short": "6e"
+  },
+  {
+    "arrondissement_id": "arr:07",
+    "number": 7,
+    "name_fr": "7ème Arrondissement (Palais-Bourbon)",
+    "area_km2": 4.091,
+    "label_short": "7e"
+  },
+  {
+    "arrondissement_id": "arr:08",
+    "number": 8,
+    "name_fr": "8ème Arrondissement (Élysée)",
+    "area_km2": 3.88,
+    "label_short": "8e"
+  },
+  {
+    "arrondissement_id": "arr:09",
+    "number": 9,
+    "name_fr": "9ème Arrondissement (Opéra)",
+    "area_km2": 2.175,
+    "label_short": "9e"
+  },
+  {
+    "arrondissement_id": "arr:10",
+    "number": 10,
+    "name_fr": "10ème Arrondissement (Entrepôt)",
+    "area_km2": 2.892,
+    "label_short": "10e"
+  },
+  {
+    "arrondissement_id": "arr:11",
+    "number": 11,
+    "name_fr": "11ème Arrondissement (Popincourt)",
+    "area_km2": 3.665,
+    "label_short": "11e"
+  },
+  {
+    "arrondissement_id": "arr:12",
+    "number": 12,
+    "name_fr": "12ème Arrondissement (Reuilly)",
+    "area_km2": 16.314,
+    "label_short": "12e"
+  },
+  {
+    "arrondissement_id": "arr:13",
+    "number": 13,
+    "name_fr": "13ème Arrondissement (Gobelins)",
+    "area_km2": 7.149,
+    "label_short": "13e"
+  },
+  {
+    "arrondissement_id": "arr:14",
+    "number": 14,
+    "name_fr": "14ème Arrondissement (Observatoire)",
+    "area_km2": 5.615,
+    "label_short": "14e"
+  },
+  {
+    "arrondissement_id": "arr:15",
+    "number": 15,
+    "name_fr": "15ème Arrondissement (Vaugirard)",
+    "area_km2": 8.494,
+    "label_short": "15e"
+  },
+  {
+    "arrondissement_id": "arr:16",
+    "number": 16,
+    "name_fr": "16ème Arrondissement (Passy)",
+    "area_km2": 16.373,
+    "label_short": "16e"
+  },
+  {
+    "arrondissement_id": "arr:17",
+    "number": 17,
+    "name_fr": "17ème Arrondissement (Batignolles-Monceau)",
+    "area_km2": 5.669,
+    "label_short": "17e"
+  },
+  {
+    "arrondissement_id": "arr:18",
+    "number": 18,
+    "name_fr": "18ème Arrondissement (Buttes-Montmartre)",
+    "area_km2": 5.996,
+    "label_short": "18e"
+  },
+  {
+    "arrondissement_id": "arr:19",
+    "number": 19,
+    "name_fr": "19ème Arrondissement (Buttes-Chaumont)",
+    "area_km2": 6.793,
+    "label_short": "19e"
+  },
+  {
+    "arrondissement_id": "arr:20",
+    "number": 20,
+    "name_fr": "20ème Arrondissement (Ménilmontant)",
+    "area_km2": 5.983,
+    "label_short": "20e"
+  }
+]
