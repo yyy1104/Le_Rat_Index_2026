@@ -8,17 +8,15 @@ Live demo: [www.parisrat.com](https://www.parisrat.com)
 
 ## Demo
 
-![Le Rat Index demo](./docs/readme/video/demo.gif)
+<p align="center">
+  <img src="docs/readme/video/demo.gif" alt="Le Rat Index demo" width="320" />
+</p>
 
 ## Screenshots
 
-### Simulation Result
-
-![Simulation result](./docs/readme/images/simulation_result.png)
-
-### Graph View
-
-![Graph view](./docs/readme/images/graph.jpg)
+| Simulation Result | Graph View |
+| --- | --- |
+| <img src="docs/readme/images/simulation_result.png" alt="Simulation result" width="320" /> | <img src="docs/readme/images/graph.jpg" alt="Graph view" width="320" /> |
 
 ## Run Locally
 
